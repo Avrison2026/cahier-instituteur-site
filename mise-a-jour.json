@@ -1,40 +1,38 @@
 {
  "format": 1,
  "application": "com.avrison.cahierinstituteur.cahier_instituteur",
- "version_code": 34,
- "version": "2.0.1",
- "tag": "v2.0.1",
- "date_publication": "2026-11-20T17:19:59Z",
- "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.1/cahier-instituteur.apk",
- "taille_octets": 90546712,
- "sha256": "4637378f2da9026748d2226871ecece9b093672f56898b96dd95c5f9f77d8942",
+ "version_code": 35,
+ "version": "2.0.2",
+ "tag": "v2.0.2",
+ "date_publication": "2026-12-02T09:36:06Z",
+ "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.2/cahier-instituteur.apk",
+ "taille_octets": 92992765,
+ "sha256": "093d491ecc76801954571c8b58120156c3e80706f94b0b3c84e81816d58597c3",
  "certificats_sha256": [
   "39c6bb9d23fa1470a470b1dd906e6935ae145ce199f847285819bc57c587d563"
  ],
  "min_sdk": 24,
  "nouveautes": [
-  "Calendrier scolaire officiel 2026-2027 : congés, dates des compositions et des examens blancs, semaine de classe sur l'accueil",
-  "« Composition du mois » : compositions mensuelles toutes faites du CP1 au CM2, modifiables avant impression",
-  "Documents de chaque classe : kits et manuels PNAPAS à cocher à l'écran, en PDF, Word ou Excel",
-  "Espace Directeur : Fiche 4 et PACC ; demande du rôle avec l'avis de nomination ou le contact du conseiller pédagogique",
-  "Notes : composition en cours proposée d'office, matières et barèmes propres à chaque classe, Orthographe au CP2",
-  "Fiches : modèle noir et blanc, colonnes Activités-maître / Activités-élèves, cadre Observations, lignes modifiables",
-  "Exercices du CP1 au CM2 et préparation au CEPE (dictées, révisions, sujets)",
-  "Programmes enrichis : maths CP1 à CE2 (renforcement, évaluation, récupération), CM1 rangé sur le guide, chants et récitations",
-  "Nouveau style : police Inter, accueil, Mes classes, outils pédagogiques et Exercices redessinés",
-  "Registre d'appel : congés marqués d'office, bouton « Valider l'appel » toujours visible",
-  "Corrections : première fiche gratuite qui ne se bloque plus, relevé de notes sur une seule page, paiement à relancer"
+  "Accueil : « Ma classe aujourd'hui » en tableau de bord du jour, huit outils et « Bon à savoir » avec des tutoriels illustrés",
+  "Une seule classe active pour toute l'application",
+  "Mes classes : nouvelle présentation (bandeau, tuiles, programme de la semaine, du mois ou de l'année)",
+  "Répartition mensuelle et registre d'appel imprimés sur les modèles officiels ; répartition qui tient compte des congés",
+  "PNAPAS CE2 : vocabulaire du guide (Séquence, enseignant.e, apprenant.e.s) ; en-tête des fiches de maths comme le guide (Unité, Jour, Matériel/Outil)",
+  "Programmes enrichis : CP1 (maths et lecture du guide, dictée), français CE2 sur le guide, EDHC du CE1 au CM2, expression écrite CM2",
+  "« Préparer une fiche » : éditions complémentaires au choix (Kosmos, Oxygène, Cristal, Je lis et j'écris)",
+  "Dates au format JJ/MM/AA ; aperçu de la fiche identique au PDF",
+  "Service client HOSTOLINK SARL : WhatsApp 05 55 26 29 12"
  ],
  "apks_architectures": {
   "arm64-v8a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.1/cahier-instituteur-arm64-v8a.apk",
-   "taille_octets": 52289843,
-   "sha256": "5ca7763808cb0586e6764f40bfc75a06b3ef469ac9cb5a65f82709eab10cbce4"
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.2/cahier-instituteur-arm64-v8a.apk",
+   "taille_octets": 54555672,
+   "sha256": "18182a3765d1f1450af4c1250e58df8e3aa40b0943c9f3ea514ee75209b32ffb"
   },
   "armeabi-v7a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.1/cahier-instituteur-armeabi-v7a.apk",
-   "taille_octets": 50880821,
-   "sha256": "7f0730533aa5bcf475e78a227f73d01dfab470b0ae8fb4ab804c5a3267a814ca"
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.2/cahier-instituteur-armeabi-v7a.apk",
+   "taille_octets": 53130266,
+   "sha256": "2f8eb5d73d1b75b68b6075ef86f9b21f26638567581f1438ecd6459cbe5f71b6"
   }
  }
 }
