@@ -1,18 +1,21 @@
 {
  "format": 1,
  "application": "com.avrison.cahierinstituteur.cahier_instituteur",
- "version_code": 35,
- "version": "2.0.2",
- "tag": "v2.0.2",
- "date_publication": "2026-12-02T09:36:06Z",
- "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.2/cahier-instituteur.apk",
- "taille_octets": 92992765,
- "sha256": "093d491ecc76801954571c8b58120156c3e80706f94b0b3c84e81816d58597c3",
+ "version_code": 36,
+ "version": "2.0.3",
+ "tag": "v2.0.3",
+ "date_publication": "2026-12-02T22:29:12Z",
+ "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.3/cahier-instituteur.apk",
+ "taille_octets": 94544146,
+ "sha256": "86ea2c2ee18954e04c48c68c276f7e5706d1d3a9ec641db3238fdabf234eaca2",
  "certificats_sha256": [
   "39c6bb9d23fa1470a470b1dd906e6935ae145ce199f847285819bc57c587d563"
  ],
  "min_sdk": 24,
  "nouveautes": [
+  "Ajout d'une classe toujours possible avec Internet, même quand la mémoire du téléphone refuse d'enregistrer",
+  "« Réessayer » fonctionne vraiment ; message clair si la mémoire du téléphone est pleine",
+  "Maternelle : EPS MS sur le guide, banque de comptines et poèmes, feuilles de l'élève des évaluations de maths",
   "Accueil : « Ma classe aujourd'hui » en tableau de bord du jour, huit outils et « Bon à savoir » avec des tutoriels illustrés",
   "Une seule classe active pour toute l'application",
   "Mes classes : nouvelle présentation (bandeau, tuiles, programme de la semaine, du mois ou de l'année)",
@@ -25,14 +28,14 @@
  ],
  "apks_architectures": {
   "arm64-v8a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.2/cahier-instituteur-arm64-v8a.apk",
-   "taille_octets": 54555672,
-   "sha256": "18182a3765d1f1450af4c1250e58df8e3aa40b0943c9f3ea514ee75209b32ffb"
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.3/cahier-instituteur-arm64-v8a.apk",
+   "taille_octets": 56074285,
+   "sha256": "60149b485645e8191723b87195f8540c437ed7a8dc6a4f9568c06366d2e1a345"
   },
   "armeabi-v7a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.2/cahier-instituteur-armeabi-v7a.apk",
-   "taille_octets": 53130266,
-   "sha256": "2f8eb5d73d1b75b68b6075ef86f9b21f26638567581f1438ecd6459cbe5f71b6"
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.3/cahier-instituteur-armeabi-v7a.apk",
+   "taille_octets": 54681647,
+   "sha256": "63a7c0986e2a89fc1abf760ba9d2366a7cc796975d360e6364285861fd9cc6ec"
   }
  }
 }
