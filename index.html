@@ -343,6 +343,8 @@
   .commentaires .etoiles { font-size: 17px; }
   .commentaires p { margin: 8px 0 10px; white-space: pre-line; }
   .commentaires .auteur { font-size: 14px; color: var(--texte-doux); }
+  .commentaires .reponse-equipe { margin-top: 12px; padding-left: 12px; border-left: 3px solid var(--encre-2); }
+  .commentaires .reponse-equipe p { margin: 4px 0 0; }
   .section.blanc .avis-note-moyenne, .section.blanc .avis-form, .section.blanc .commentaires li { background: var(--fond); }
 
 
@@ -1113,7 +1115,10 @@ dialog p { font-size:16px; }
         }).join('');
         document.getElementById('avis-liste').innerHTML = (d.commentaires || []).map(c =>
           '<li>' + etoiles(c.note || 0) + '<p>' + echapper(c.commentaire || '') + '</p>' +
-          '<span class="auteur">' + echapper(c.prenom || 'Un collègue') + (c.date ? ' · ' + dateFr(c.date) : '') + '</span></li>'
+          '<span class="auteur">' + echapper(c.prenom || 'Un collègue') + (c.date ? ' · ' + dateFr(c.date) : '') + '</span>' +
+          (c.reponse && c.reponse.texte ? '<div class="reponse-equipe"><span class="auteur">Réponse de l’équipe du Cahier' +
+            (c.reponse.date ? ' · ' + dateFr(c.reponse.date) : '') + '</span><p>' + echapper(c.reponse.texte) + '</p></div>' : '') +
+          '</li>'
         ).join('');
       } catch (e) { /* hors ligne : la rubrique reste affichée sans chiffres */ }
     }
