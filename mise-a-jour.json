@@ -1,18 +1,22 @@
 {
  "format": 1,
  "application": "com.avrison.cahierinstituteur.cahier_instituteur",
- "version_code": 36,
- "version": "2.0.3",
- "tag": "v2.0.3",
- "date_publication": "2026-12-02T22:29:12Z",
- "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.3/cahier-instituteur.apk",
- "taille_octets": 94544146,
- "sha256": "86ea2c2ee18954e04c48c68c276f7e5706d1d3a9ec641db3238fdabf234eaca2",
+ "version_code": 38,
+ "version": "2.0.5",
+ "tag": "v2.0.5",
+ "date_publication": "2026-12-05T22:37:43Z",
+ "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.5/cahier-instituteur.apk",
+ "taille_octets": 101929158,
+ "sha256": "8e5293376735470c2c4998869fee5159cb3c2c54cbae1ff80e3e3c31f96a6f44",
  "certificats_sha256": [
   "39c6bb9d23fa1470a470b1dd906e6935ae145ce199f847285819bc57c587d563"
  ],
  "min_sdk": 24,
  "nouveautes": [
+  "Messages d'erreur clairs : chaque message dit ce qui ne va pas et quoi faire, plus aucun texte technique",
+  "Fiches de remédiation PNAPAS et de maternelle au même modèle que les fiches de cours (plus de pages à moitié vides ni de lignes « (suite) »)",
+  "En-tête des fiches sans cadres, aligné sur les tableaux",
+  "Hors connexion : message clair quand une fonction a besoin d'Internet",
   "Ajout d'une classe toujours possible avec Internet, même quand la mémoire du téléphone refuse d'enregistrer",
   "« Réessayer » fonctionne vraiment ; message clair si la mémoire du téléphone est pleine",
   "Maternelle : EPS MS sur le guide, banque de comptines et poèmes, feuilles de l'élève des évaluations de maths",
@@ -28,14 +32,14 @@
  ],
  "apks_architectures": {
   "arm64-v8a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.3/cahier-instituteur-arm64-v8a.apk",
-   "taille_octets": 56074285,
-   "sha256": "60149b485645e8191723b87195f8540c437ed7a8dc6a4f9568c06366d2e1a345"
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.5/cahier-instituteur-arm64-v8a.apk",
+   "taille_octets": 66768865,
+   "sha256": "e21a683d8fd388c5d2ef86d20078bdc5a976acf0ef12553c8f5ad820a2ba62d9"
   },
   "armeabi-v7a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.3/cahier-instituteur-armeabi-v7a.apk",
-   "taille_octets": 54681647,
-   "sha256": "63a7c0986e2a89fc1abf760ba9d2366a7cc796975d360e6364285861fd9cc6ec"
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.5/cahier-instituteur-armeabi-v7a.apk",
+   "taille_octets": 64819175,
+   "sha256": "1b736f956d6ce79f79b3b5b16e7322ae15edde813e7a8e919f25661e82b563b1"
   }
  }
 }
