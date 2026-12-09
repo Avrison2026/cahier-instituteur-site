@@ -1,18 +1,19 @@
 {
  "format": 1,
  "application": "com.avrison.cahierinstituteur.cahier_instituteur",
- "version_code": 40,
- "version": "2.0.6",
- "tag": "v2.0.6",
- "date_publication": "2026-12-08T14:55:22Z",
- "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.6/cahier-instituteur.apk",
+ "version_code": 41,
+ "version": "2.0.7",
+ "tag": "v2.0.7",
+ "date_publication": "2026-12-09T12:15:39Z",
+ "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.7/cahier-instituteur.apk",
  "taille_octets": 100408827,
- "sha256": "438bc6823d389aee475edede571d0f7f3ae8d89ce17668bf1139bf1efb5d5eaa",
+ "sha256": "f8bf6f711292c08edc918b799f25c4dc2917449b1c685900860accaf8623c444",
  "certificats_sha256": [
   "39c6bb9d23fa1470a470b1dd906e6935ae145ce199f847285819bc57c587d563"
  ],
  "min_sdk": 24,
  "nouveautes": [
+  "Résultat de composition : photo de l'élève et rang sur le résultat de chaque composition (officielle et mensuelle)",
   "Accueil : carte des fêtes de fin d'année et phrase de bienvenue plus lisible",
   "« Préparer une fiche » : le livre officiel (couverture et nom) dans la liste des disciplines ; éditions du manuel sur une seule ligne",
   "En-tête des fiches PNAPAS et maternelle aligné, sans cadre (PDF et Word)",
@@ -25,14 +26,14 @@
  ],
  "apks_architectures": {
   "arm64-v8a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.6/cahier-instituteur-arm64-v8a.apk",
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.7/cahier-instituteur-arm64-v8a.apk",
    "taille_octets": 65084694,
-   "sha256": "c592b9682ab6cc4f168d5e494e474d1c2bf390f6b23c477b3636afc41a098a9e"
+   "sha256": "00bd9b3b03140c6033eb10d54ded31622f5b0ea7d19aa717c8fd950bd110a87b"
   },
   "armeabi-v7a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.6/cahier-instituteur-armeabi-v7a.apk",
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.7/cahier-instituteur-armeabi-v7a.apk",
    "taille_octets": 63102232,
-   "sha256": "97a296c614c59bab81683572fb469263f3d9226f093ac968e4ba0e86ecfca78c"
+   "sha256": "ce960a7a99febf2bf17f8dd17822ec8cb1ad895b7ec261646ad01defd7456be6"
   }
  }
 }
