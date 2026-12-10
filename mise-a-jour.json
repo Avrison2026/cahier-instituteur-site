@@ -1,39 +1,39 @@
 {
  "format": 1,
  "application": "com.avrison.cahierinstituteur.cahier_instituteur",
- "version_code": 41,
- "version": "2.0.7",
- "tag": "v2.0.7",
- "date_publication": "2026-12-09T12:15:39Z",
- "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.7/cahier-instituteur.apk",
- "taille_octets": 100408827,
- "sha256": "f8bf6f711292c08edc918b799f25c4dc2917449b1c685900860accaf8623c444",
+ "version_code": 42,
+ "version": "2.0.8",
+ "tag": "v2.0.8",
+ "date_publication": "2026-12-10T23:05:22Z",
+ "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.8/cahier-instituteur.apk",
+ "taille_octets": 101262855,
+ "sha256": "2fba127015b8a9e9de4eecc0cadd61d65e6550dbb0429a1dd9aa0ccace863d48",
  "certificats_sha256": [
   "39c6bb9d23fa1470a470b1dd906e6935ae145ce199f847285819bc57c587d563"
  ],
  "min_sdk": 24,
  "nouveautes": [
+  "Bulletins : tous les bulletins de la classe en un seul PDF (1, 2 ou 4 par feuille A4)",
+  "Mes classes : tous les écrans de la classe au même style ; filles en rouge dans la liste",
+  "Matières et barèmes : moyenne de la classe sur 10 ou sur 20, au choix",
+  "Mes fiches : durée et nombre de pages, favoris, recherche par la voix (micro)",
+  "Recherche de l'accueil : recherche par la voix (micro)",
+  "Accueil : bandeau d'information mis à jour sans nouvelle version",
   "Résultat de composition : photo de l'élève et rang sur le résultat de chaque composition (officielle et mensuelle)",
   "Accueil : carte des fêtes de fin d'année et phrase de bienvenue plus lisible",
   "« Préparer une fiche » : le livre officiel (couverture et nom) dans la liste des disciplines ; éditions du manuel sur une seule ligne",
-  "En-tête des fiches PNAPAS et maternelle aligné, sans cadre (PDF et Word)",
-  "PNAPAS : catalogue des activités imprimable (155 fiches d'activités : lecture, mathématiques, soutien CP)",
-  "Formation continue : modules, tests et médailles (abonnés Pro Max)",
-  "Bulletin : rang et photo de l'élève sur le relevé de notes",
-  "Couvertures des manuels pour reconnaître chaque livre",
-  "Programme et maternelle toujours à jour (servis par le serveur) ; dates de la maternelle au format JJ/MM/AA",
-  "Mathématiques CM1 et CM2 en rotation (nombres, grandeurs, géométrie) dans le cahier journal"
+  "En-tête des fiches PNAPAS et maternelle aligné, sans cadre (PDF et Word)"
  ],
  "apks_architectures": {
   "arm64-v8a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.7/cahier-instituteur-arm64-v8a.apk",
-   "taille_octets": 65084694,
-   "sha256": "00bd9b3b03140c6033eb10d54ded31622f5b0ea7d19aa717c8fd950bd110a87b"
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.8/cahier-instituteur-arm64-v8a.apk",
+   "taille_octets": 65889570,
+   "sha256": "bbc2bd2fbf4ba3ad21afe8a9b42174115891f9f933a01c725809820d89f2754c"
   },
   "armeabi-v7a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.7/cahier-instituteur-armeabi-v7a.apk",
-   "taille_octets": 63102232,
-   "sha256": "ce960a7a99febf2bf17f8dd17822ec8cb1ad895b7ec261646ad01defd7456be6"
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.8/cahier-instituteur-armeabi-v7a.apk",
+   "taille_octets": 63956264,
+   "sha256": "80281abe718740c5152df3c7467fc18774b70c0f4a0d6f72b7ac1c7a43277189"
   }
  }
 }
