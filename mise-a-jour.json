@@ -1,39 +1,39 @@
 {
  "format": 1,
  "application": "com.avrison.cahierinstituteur.cahier_instituteur",
- "version_code": 42,
- "version": "2.0.8",
- "tag": "v2.0.8",
- "date_publication": "2026-12-10T23:05:22Z",
- "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.8/cahier-instituteur.apk",
- "taille_octets": 101262855,
- "sha256": "2fba127015b8a9e9de4eecc0cadd61d65e6550dbb0429a1dd9aa0ccace863d48",
+ "version_code": 43,
+ "version": "2.0.9",
+ "tag": "v2.0.9",
+ "date_publication": "2026-12-11T09:34:16Z",
+ "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.9/cahier-instituteur.apk",
+ "taille_octets": 101344775,
+ "sha256": "d85d65fee67677044f11b3b05c4432a6af20d78daf9b73f68e143d83475d805e",
  "certificats_sha256": [
   "39c6bb9d23fa1470a470b1dd906e6935ae145ce199f847285819bc57c587d563"
  ],
  "min_sdk": 24,
  "nouveautes": [
+  "Impression : pages qui occupent toute la feuille, marges étroites, comme le registre d'appel",
+  "Liste de classe : lignes et texte agrandis quand la liste laisse de la place",
+  "Relevé de notes et résultat d'un élève répartis sur toute la page",
+  "Bulletins de la classe : 2 par feuille côte à côte, 4 par feuille couchés (A4 couchée)",
+  "Résultats de la classe : IEPP et nom de l'enseignant dans l'en-tête",
   "Bulletins : tous les bulletins de la classe en un seul PDF (1, 2 ou 4 par feuille A4)",
   "Mes classes : tous les écrans de la classe au même style ; filles en rouge dans la liste",
   "Matières et barèmes : moyenne de la classe sur 10 ou sur 20, au choix",
   "Mes fiches : durée et nombre de pages, favoris, recherche par la voix (micro)",
-  "Recherche de l'accueil : recherche par la voix (micro)",
-  "Accueil : bandeau d'information mis à jour sans nouvelle version",
-  "Résultat de composition : photo de l'élève et rang sur le résultat de chaque composition (officielle et mensuelle)",
-  "Accueil : carte des fêtes de fin d'année et phrase de bienvenue plus lisible",
-  "« Préparer une fiche » : le livre officiel (couverture et nom) dans la liste des disciplines ; éditions du manuel sur une seule ligne",
-  "En-tête des fiches PNAPAS et maternelle aligné, sans cadre (PDF et Word)"
+  "Recherche de l'accueil : recherche par la voix (micro)"
  ],
  "apks_architectures": {
   "arm64-v8a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.8/cahier-instituteur-arm64-v8a.apk",
-   "taille_octets": 65889570,
-   "sha256": "bbc2bd2fbf4ba3ad21afe8a9b42174115891f9f933a01c725809820d89f2754c"
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.9/cahier-instituteur-arm64-v8a.apk",
+   "taille_octets": 65955106,
+   "sha256": "eadcf8d05ad5cdd7dfde0e96e0b5b211ee2b3a1b7c6957644d7990d6133d72cf"
   },
   "armeabi-v7a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.8/cahier-instituteur-armeabi-v7a.apk",
-   "taille_octets": 63956264,
-   "sha256": "80281abe718740c5152df3c7467fc18774b70c0f4a0d6f72b7ac1c7a43277189"
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.9/cahier-instituteur-armeabi-v7a.apk",
+   "taille_octets": 63972648,
+   "sha256": "b5c8ac60a3cbfffb5247450694e8fe8e75461705ede531a3be0eb7dfaf0178bf"
   }
  }
 }
