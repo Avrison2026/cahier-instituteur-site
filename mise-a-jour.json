@@ -1,39 +1,39 @@
 {
  "format": 1,
  "application": "com.avrison.cahierinstituteur.cahier_instituteur",
- "version_code": 43,
- "version": "2.0.9",
- "tag": "v2.0.9",
- "date_publication": "2026-12-11T09:34:16Z",
- "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.9/cahier-instituteur.apk",
- "taille_octets": 101344775,
- "sha256": "d85d65fee67677044f11b3b05c4432a6af20d78daf9b73f68e143d83475d805e",
+ "version_code": 44,
+ "version": "2.0.10",
+ "tag": "v2.0.10",
+ "date_publication": "2026-12-12T15:02:16Z",
+ "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.10/cahier-instituteur.apk",
+ "taille_octets": 101787371,
+ "sha256": "451d7044897e924e9aa655941205debc0689c67ee2d268f5474c2efc41032216",
  "certificats_sha256": [
   "39c6bb9d23fa1470a470b1dd906e6935ae145ce199f847285819bc57c587d563"
  ],
  "min_sdk": 24,
  "nouveautes": [
+  "Statistiques des compositions : garçons / filles / total, taux de réussite, tranches de moyennes",
+  "Statistiques par matière, tableau d'honneur, élèves sous la moyenne, progression",
+  "Statistiques en 3 onglets avec anneaux, histogramme et courbes ; PDF avec graphiques",
+  "Résultats de la composition (PDF et Word) : le résultat + les statistiques détaillées",
+  "Fiches PNAPAS du CP1 et du CP2 : plus de ligne « Thème » dans l'en-tête",
   "Impression : pages qui occupent toute la feuille, marges étroites, comme le registre d'appel",
   "Liste de classe : lignes et texte agrandis quand la liste laisse de la place",
   "Relevé de notes et résultat d'un élève répartis sur toute la page",
   "Bulletins de la classe : 2 par feuille côte à côte, 4 par feuille couchés (A4 couchée)",
-  "Résultats de la classe : IEPP et nom de l'enseignant dans l'en-tête",
-  "Bulletins : tous les bulletins de la classe en un seul PDF (1, 2 ou 4 par feuille A4)",
-  "Mes classes : tous les écrans de la classe au même style ; filles en rouge dans la liste",
-  "Matières et barèmes : moyenne de la classe sur 10 ou sur 20, au choix",
-  "Mes fiches : durée et nombre de pages, favoris, recherche par la voix (micro)",
-  "Recherche de l'accueil : recherche par la voix (micro)"
+  "Résultats de la classe : IEPP et nom de l'enseignant dans l'en-tête"
  ],
  "apks_architectures": {
   "arm64-v8a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.9/cahier-instituteur-arm64-v8a.apk",
-   "taille_octets": 65955106,
-   "sha256": "eadcf8d05ad5cdd7dfde0e96e0b5b211ee2b3a1b7c6957644d7990d6133d72cf"
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.10/cahier-instituteur-arm64-v8a.apk",
+   "taille_octets": 66151942,
+   "sha256": "4e518011af445880abae88a0b06f3a5d35856f0c14755d2649e64b9c74f29732"
   },
   "armeabi-v7a": {
-   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.9/cahier-instituteur-armeabi-v7a.apk",
-   "taille_octets": 63972648,
-   "sha256": "b5c8ac60a3cbfffb5247450694e8fe8e75461705ede531a3be0eb7dfaf0178bf"
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.10/cahier-instituteur-armeabi-v7a.apk",
+   "taille_octets": 64218636,
+   "sha256": "f57df9cdf19c11c144ad6066932f7b4ac47763a5ea592173e8c2b5fe6c279924"
   }
  }
 }
