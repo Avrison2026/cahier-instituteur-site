@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mettre à jour l'application — Cahier de l'instituteur</title>
+<meta name="description" content="Tutoriel pas à pas : installer la nouvelle version de l'application, passer l'avertissement de Google Play Protect.">
+<style>
+  :root{--marine:#0F1F4D;--orange:#ef7f1a;--vert:#176B63;--texte:#1F2A44;--texte-doux:#5A6478;--carte:#FFFFFF;--bordure:#E3E8EF;--fond:#F5F7FA;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--fond);color:var(--texte);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;}
+  .wrap{max-width:720px;margin:0 auto;padding:0 16px 70px;}
+  header{background:var(--marine);color:#fff;padding:40px 16px 28px;}
+  header .inner{max-width:720px;margin:0 auto;}
+  header h1{font-size:1.55rem;margin:0 0 8px;line-height:1.3;}
+  header p{color:rgba(255,255,255,.8);margin:0;font-size:.95rem;}
+  h2{font-size:1.18rem;color:var(--marine);margin:38px 0 10px;padding-top:6px;border-top:3px solid var(--orange);}
+  p,li{font-size:.98rem;}
+  .maj{color:var(--texte-doux);font-size:.85rem;margin-top:14px;}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.92rem;background:var(--carte);}
+  th,td{text-align:left;padding:9px 10px;border:1px solid var(--bordure);vertical-align:top;}
+  th{background:#EEF2F8;color:var(--marine);font-size:.85rem;}
+  .defilement{overflow-x:auto;}
+  ol,ul{padding-left:22px;}
+  li{margin:6px 0;}
+  li > ul,li > ol{margin:4px 0;}
+  .sommaire{background:var(--carte);border:1px solid var(--bordure);border-radius:10px;padding:12px 18px;margin:18px 0;}
+  .sommaire ol{margin:6px 0;}
+  a{color:var(--marine);}
+  footer{padding:30px 16px 50px;color:var(--texte-doux);font-size:.88rem;text-align:center;}
+  @media print{header{background:none;color:#000;padding:0 0 10px;}header p{color:#333;}body{background:#fff;}h2{break-after:avoid;}table{break-inside:avoid;}.sommaire,footer{display:none;}}
+
+  .rassure{background:#E8F4F1;border-left:5px solid var(--vert);border-radius:8px;padding:12px 16px;margin:16px 0;}
+  .attention{background:#FFF3E6;border-left:5px solid var(--orange);border-radius:8px;padding:12px 16px;margin:16px 0;}
+  .bouton{display:inline-block;background:#E9EEF7;border:1px solid #C9D3E6;border-radius:6px;padding:0 6px;font-weight:700;white-space:nowrap;}
+  .gros{display:block;text-align:center;background:var(--orange);color:#fff;font-weight:700;text-decoration:none;border-radius:10px;padding:14px;margin:14px 0;font-size:1.05rem;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <h1>Mettre à jour l'application</h1>
+    <p>Tutoriel pas à pas · tous les téléphones Android · Cahier de l'instituteur</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="maj">Mis à jour le 12 décembre 2026</p>
+  <div class="rassure"><b>Rassurez-vous.</b> Une mise à jour <b>ne supprime rien</b> : vos classes, vos élèves, vos notes, vos fiches et votre abonnement sont conservés. L'application vient de l'éditeur <b>HOSTOLINK</b>. Google affiche un avertissement seulement parce qu'elle n'est pas téléchargée depuis le Play Store : ce n'est pas un virus.</div>
+  <div class="sommaire"><b>Sommaire</b><ol><li><a href="#s1">Lancer la mise à jour</a></li><li><a href="#s2">L'avertissement de Google : « Installer quand même »</a></li><li><a href="#s3">« Autoriser cette source »</a></li><li><a href="#s4">L'écran reste bloqué</a></li><li><a href="#s5">J'ai refusé : la mise à jour ne se présente plus</a></li><li><a href="#s6">Pas assez de place, téléchargement coupé</a></li><li><a href="#s7">Ma version est très ancienne : passer par le site</a></li><li><a href="#s8">Questions fréquentes</a></li></ol></div>
+
+<h2 id="s1">1. Lancer la mise à jour</h2>
+<p>Quand une nouvelle version existe, l'application affiche à l'ouverture l'écran <b>« Nouvelle version disponible »</b>.</p>
+<ol>
+<li>Si possible, connectez-vous en <b>Wi-Fi</b> ou vérifiez vos <b>données mobiles</b> : le fichier pèse entre 50 et 100 Mo.</li>
+<li>Touchez <span class="bouton">Mettre à jour maintenant</span>.</li>
+<li><b>Gardez l'application ouverte</b> pendant le téléchargement (la barre avance en %). Une coupure ne fait rien perdre : le téléchargement reprendra là où il s'est arrêté.</li>
+<li>Android affiche ensuite sa propre fenêtre : touchez <span class="bouton">INSTALLER</span> (ou <span class="bouton">METTRE À JOUR</span>).</li>
+<li>Si Google affiche un avertissement, suivez la <a href="#s2">partie 2</a>.</li>
+<li>L'application se ferme quelques secondes puis revient. Si elle ne revient pas seule, rouvrez-la : c'est terminé.</li>
+</ol>
+
+<h2 id="s2">2. L'avertissement de Google : « Installer quand même »</h2>
+<p>Sur beaucoup de téléphones, <b>Google Play Protect</b> affiche une fenêtre du genre <b>« Appli bloquée pour protéger votre appareil »</b> ou <b>« Bloquée par Play Protect »</b>. Elle ne montre souvent que <span class="bouton">OK</span> : <b>ne touchez pas OK</b>, sinon l'installation est annulée.</p>
+<div class="attention"><b>Le bouton « Installer quand même » est caché.</b> Il apparaît seulement quand on ouvre le détail et qu'on fait défiler la fenêtre.</div>
+<ol>
+<li>Dans la fenêtre de Google, touchez <span class="bouton">Plus de détails</span> (ou la petite flèche <b>⌄</b>).</li>
+<li><b>Faites défiler la fenêtre vers le bas</b> avec le doigt.</li>
+<li>Touchez <span class="bouton">Installer quand même</span>.</li>
+<li>Si Google propose d'<b>envoyer l'application pour analyse</b>, vous pouvez répondre <span class="bouton">Envoyer</span> ou <span class="bouton">Ne pas envoyer</span> : les deux conviennent.</li>
+<li>L'installation continue normalement.</li>
+</ol>
+<p><b>Vous avez touché OK par erreur ?</b> Ce n'est pas grave : rien n'est perdu. Rouvrez l'application et touchez <span class="bouton">Réessayer</span>, ou passez par <b>Réglages → Mises à jour</b> (<a href="#s5">partie 5</a>).</p>
+
+<h2 id="s3">3. « Autoriser cette source »</h2>
+<p>La première fois, Android demande si l'application <b>Cahier de l'instituteur</b> a le droit d'installer des mises à jour.</p>
+<ol>
+<li>Touchez <span class="bouton">Autoriser</span> (ou <span class="bouton">Paramètres</span>) dans l'écran de l'application.</li>
+<li>Activez le bouton <b>« Autoriser cette source »</b> (selon les téléphones : « Autoriser depuis cette source » ou « Installer des applis inconnues »).</li>
+<li>Revenez en arrière avec la flèche ou le geste retour : l'installation reprend seule.</li>
+</ol>
+<p>Cette autorisation est demandée <b>une seule fois</b> : les mises à jour suivantes iront plus vite.</p>
+
+<h2 id="s4">4. L'écran reste bloqué</h2>
+<p>Parfois l'écran affiche « Dans la fenêtre d'Android, appuyez sur INSTALLER », mais aucune fenêtre n'est visible et rien ne bouge.</p>
+<ol>
+<li>Fermez complètement l'application : touchez le bouton des <b>applications récentes</b> (carré ou trois traits en bas de l'écran), puis faites glisser <b>Cahier de l'instituteur</b> vers le haut.</li>
+<li>Rouvrez l'application. Le fichier déjà téléchargé est gardé : l'écran indique <b>« La nouvelle version est déjà téléchargée »</b>.</li>
+<li>Touchez <span class="bouton">Mettre à jour maintenant</span>, puis suivez les <a href="#s2">parties 2</a> et <a href="#s3">3</a>.</li>
+</ol>
+
+<h2 id="s5">5. J'ai refusé : la mise à jour ne se présente plus</h2>
+<p>Vous pouvez toujours la relancer vous-même :</p>
+<ol>
+<li>Ouvrez <b>Réglages</b> (en bas de l'écran), rubrique « Application », puis <b>Mises à jour</b>. (Vous pouvez aussi chercher « Mises à jour » dans la recherche de l'Accueil.)</li>
+<li>Touchez <span class="bouton">Vérifier les mises à jour</span>.</li>
+<li>Touchez <span class="bouton">Mettre à jour</span> (ou <span class="bouton">Réessayer</span>, ou <span class="bouton">Installer la mise à jour</span>), puis suivez les <a href="#s2">parties 2</a> et <a href="#s3">3</a>.</li>
+</ol>
+
+<h2 id="s6">6. Pas assez de place, téléchargement coupé</h2>
+<ul>
+<li><b>« Espace de stockage insuffisant »</b> : il faut environ <b>250 Mo libres</b>. Supprimez des vidéos ou des photos WhatsApp, ou videz le dossier Téléchargements, puis touchez <span class="bouton">Réessayer</span>.</li>
+<li><b>« La connexion a été interrompue »</b> : touchez <span class="bouton">Réessayer</span>. Le téléchargement reprend là où il s'était arrêté.</li>
+<li><b>« Cette version entre en conflit avec l'application installée »</b> : n'installez que le fichier du site officiel (partie 7) et écrivez-nous si le message revient.</li>
+</ul>
+
+<h2 id="s7">7. Ma version est très ancienne : passer par le site</h2>
+<p>Si votre application n'a pas de bouton de mise à jour, ou si rien ne marche, installez la nouvelle version depuis le site. <b>N'effacez pas l'ancienne application</b> : la nouvelle s'installe par-dessus et garde tout.</p>
+<a class="gros" href="/#telecharger">Ouvrir la page de téléchargement</a>
+<ol>
+<li>Sur le téléphone, touchez <span class="bouton">Télécharger l'APK Android</span> et attendez la fin du téléchargement.</li>
+<li>Ouvrez le fichier <b>cahier-instituteur</b> (dans la notification, ou dans <b>Fichiers → Téléchargements</b>).</li>
+<li>Si Android le demande, autorisez votre navigateur (Chrome) à installer des applications (<a href="#s3">partie 3</a>).</li>
+<li>Touchez <span class="bouton">Mettre à jour</span> (ou <span class="bouton">Installer</span>), puis passez l'avertissement de Google (<a href="#s2">partie 2</a>).</li>
+</ol>
+
+<h2 id="s8">8. Questions fréquentes</h2>
+<p><b>Est-ce que je vais perdre mes classes ou mon abonnement ?</b><br>Non. La mise à jour remplace seulement l'application. Vos données restent sur le téléphone et sur votre compte.</p>
+<p><b>Pourquoi Google dit que l'application est dangereuse ?</b><br>Google se méfie de toute application qui ne vient pas du Play Store. Le Cahier de l'instituteur est signé par son éditeur HOSTOLINK, et l'application vérifie elle-même que le fichier vient bien de nous avant de l'installer.</p>
+<p><b>Combien de temps ça prend ?</b><br>Quelques minutes en Wi-Fi ; un peu plus avec les données mobiles.</p>
+<p><b>Je suis bloqué malgré tout.</b><br>Écrivez-nous (<b>Réglages → Nous contacter</b>) avec, si possible, une capture d'écran du message affiché.</p>
+</div>
+
+<footer>Cahier de l'instituteur — au service de l'école ivoirienne. <a href="/">cahier-de-l-instituteur.com</a></footer>
+
+</body>
+</html>
