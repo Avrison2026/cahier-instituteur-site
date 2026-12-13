@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Ouverture du lien — Cahier de l'instituteur</title>
+<!--
+  13/12/2026 : relais des liens extérieurs des messages de l'application (groupe WhatsApp, vidéo...).
+  Les applications installées n'ouvrent que les adresses de ce site : le message porte /lien/?n=CODE,
+  et cette page passe la main au serveur, qui renvoie vers le lien enregistré par l'administration.
+  Aucune adresse n'est lue dans la page elle-même (pas de redirection ouverte).
+-->
+<style>
+  :root{--marine:#0F1F4D;--orange:#ef7f1a;--texte:#1F2A44;--texte-doux:#5A6478;--fond:#F5F7FA;}
+  body{margin:0;background:var(--fond);color:var(--texte);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;}
+  main{max-width:520px;margin:0 auto;padding:60px 20px;text-align:center;}
+  h1{font-size:1.3rem;color:var(--marine);margin:0 0 12px;}
+  p{color:var(--texte-doux);}
+  a{color:var(--marine);font-weight:600;}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="titre">Ouverture du lien…</h1>
+  <p id="texte">Un instant, vous allez être redirigé.</p>
+  <p><a href="https://cahier-de-l-instituteur.com/">Retour au site du Cahier de l'instituteur</a></p>
+</main>
+<script>
+  (function () {
+    var SERVEUR = "https://cahier-de-l-instituteur-production.up.railway.app";
+    var params = new URLSearchParams(window.location.search);
+    var code = (params.get("n") || "").toLowerCase();
+    if (/^[0-9a-f]{12}$/.test(code) && !params.has("indisponible")) {
+      window.location.replace(SERVEUR + "/lien/" + code);
+      return;
+    }
+    document.getElementById("titre").textContent = "Ce lien n'est plus disponible";
+    document.getElementById("texte").textContent =
+      "Le message qui le contenait a peut-être été retiré. Consultez la cloche de l'application pour les messages récents.";
+  })();
+</script>
+</body>
+</html>
