@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "application": "com.avrison.cahierinstituteur.cahier_instituteur",
+ "version_code": 44,
+ "version": "2.0.10",
+ "tag": "v2.0.10",
+ "date_publication": "2026-12-13T00:28:30Z",
+ "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.10/cahier-instituteur.apk",
+ "taille_octets": 101872681,
+ "sha256": "972e4f5ffc33f97d4803ac1a6145b07c8dd09aa3c42d50d0da99b98726489cc9",
+ "certificats_sha256": [
+  "39c6bb9d23fa1470a470b1dd906e6935ae145ce199f847285819bc57c587d563"
+ ],
+ "min_sdk": 24,
+ "nouveautes": [
+  "Décisions de fin d'année : admis dès 5/10 ou 10/20 de moyenne annuelle, sinon redouble",
+  "Repêchage : l'enseignant coche les élèves à faire passer en classe supérieure",
+  "Décision imprimée sur le relevé, les bulletins de la classe et la synthèse de fin d'année",
+  "Appréciation automatique du travail de la classe d'après le taux de réussite",
+  "Appréciations facultatives du directeur, du conseiller ou de l'inspecteur sous leur signature",
+  "Espace Directeur : feuille de résultats de l'établissement (présents, admis, % par niveau)",
+  "Mise à jour : écran « Avant d'installer » qui explique l'avertissement de Google Play Protect",
+  "Symbole de chargement à l'ouverture ; nom « Cahier de l'instituteur » sous l'icône",
+  "Statistiques des compositions : garçons / filles / total, taux de réussite, tranches de moyennes",
+  "Statistiques en 3 onglets avec anneaux, histogramme et courbes ; PDF avec graphiques"
+ ],
+ "apks_architectures": {
+  "arm64-v8a": {
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.10/cahier-instituteur-arm64-v8a.apk",
+   "taille_octets": 66188100,
+   "sha256": "05f1e4a26fe81d61cfa7d28489d6cac8ab6b021cb646f563a38a63d3304aaa02"
+  },
+  "armeabi-v7a": {
+   "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.10/cahier-instituteur-armeabi-v7a.apk",
+   "taille_octets": 64303942,
+   "sha256": "2df2be22870d37f8dd0efc97f3fd6a00196ef71564de5574eadfe2321574ae45"
+  }
+ }
+}
