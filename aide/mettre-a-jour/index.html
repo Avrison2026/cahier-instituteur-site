@@ -32,6 +32,10 @@
 
   .rassure{background:#E8F4F1;border-left:5px solid var(--vert);border-radius:8px;padding:12px 16px;margin:16px 0;}
   .attention{background:#FFF3E6;border-left:5px solid var(--orange);border-radius:8px;padding:12px 16px;margin:16px 0;}
+  .captures{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:14px 0;}
+  .captures figure{margin:0;flex:1 1 220px;max-width:300px;text-align:center;}
+  .captures img{width:100%;height:auto;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,.18);}
+  .captures figcaption{font-weight:700;margin-top:6px;}
   .bouton{display:inline-block;background:#E9EEF7;border:1px solid #C9D3E6;border-radius:6px;padding:0 6px;font-weight:700;white-space:nowrap;}
   .gros{display:block;text-align:center;background:var(--orange);color:#fff;font-weight:700;text-decoration:none;border-radius:10px;padding:14px;margin:14px 0;font-size:1.05rem;}
 </style>
@@ -48,7 +52,7 @@
 <div class="wrap">
   <p class="maj">Mis à jour le 12 décembre 2026</p>
   <div class="rassure"><b>Rassurez-vous.</b> Une mise à jour <b>ne supprime rien</b> : vos classes, vos élèves, vos notes, vos fiches et votre abonnement sont conservés. L'application vient de l'éditeur <b>HOSTOLINK</b>. Google affiche un avertissement seulement parce qu'elle n'est pas téléchargée depuis le Play Store : ce n'est pas un virus.</div>
-  <div class="sommaire"><b>Sommaire</b><ol><li><a href="#s1">Lancer la mise à jour</a></li><li><a href="#s2">L'avertissement de Google : « Installer quand même »</a></li><li><a href="#s3">« Autoriser cette source »</a></li><li><a href="#s4">L'écran reste bloqué</a></li><li><a href="#s5">J'ai refusé : la mise à jour ne se présente plus</a></li><li><a href="#s6">Pas assez de place, téléchargement coupé</a></li><li><a href="#s7">Ma version est très ancienne : passer par le site</a></li><li><a href="#s8">Questions fréquentes</a></li></ol></div>
+  <div class="sommaire"><b>Sommaire</b><ol><li><a href="#s1">Lancer la mise à jour</a></li><li><a href="#s2">L'avertissement de Google : « Installer sans analyser » ou « Installer quand même »</a></li><li><a href="#s3">« Autoriser cette source »</a></li><li><a href="#s4">L'écran reste bloqué</a></li><li><a href="#s5">J'ai refusé : la mise à jour ne se présente plus</a></li><li><a href="#s6">Pas assez de place, téléchargement coupé</a></li><li><a href="#s7">Ma version est très ancienne : passer par le site</a></li><li><a href="#s8">Questions fréquentes</a></li></ol></div>
 
 <h2 id="s1">1. Lancer la mise à jour</h2>
 <p>Quand une nouvelle version existe, l'application affiche à l'ouverture l'écran <b>« Nouvelle version disponible »</b>.</p>
@@ -61,8 +65,23 @@
 <li>L'application se ferme quelques secondes puis revient. Si elle ne revient pas seule, rouvrez-la : c'est terminé.</li>
 </ol>
 
-<h2 id="s2">2. L'avertissement de Google : « Installer quand même »</h2>
-<p>Sur beaucoup de téléphones, <b>Google Play Protect</b> affiche une fenêtre du genre <b>« Appli bloquée pour protéger votre appareil »</b> ou <b>« Bloquée par Play Protect »</b>. Elle ne montre souvent que <span class="bouton">OK</span> : <b>ne touchez pas OK</b>, sinon l'installation est annulée.</p>
+<h2 id="s2">2. L'avertissement de Google : « Installer sans analyser » ou « Installer quand même »</h2>
+<p>L'application ne vient pas du Play Store : c'est pour cela que Google affiche un avertissement. Elle est sûre, c'est la même que vous utilisez déjà. Selon le téléphone, la fenêtre est l'une des deux ci-dessous.</p>
+
+<h3>Cas A : « Analyse d'appli recommandée »</h3>
+<div class="captures">
+<figure><img src="play-protect-1.webp" width="420" height="647" alt="Fenêtre Google Play Protect « Analyse d'appli recommandée », avec le lien Plus de détails"><figcaption>1. Touchez « Plus de détails »</figcaption></figure>
+<figure><img src="play-protect-2.webp" width="420" height="744" alt="La même fenêtre ouverte : le lien Installer sans analyser apparaît au-dessus des boutons"><figcaption>2. Touchez « Installer sans analyser »</figcaption></figure>
+</div>
+<ol>
+<li>Touchez <span class="bouton">Plus de détails</span> (avec la petite flèche <b>⌄</b>).</li>
+<li>Un texte s'ajoute. Touchez <span class="bouton">Installer sans analyser</span> : c'est écrit en petit, <b>au-dessus</b> des deux grands boutons.</li>
+<li>L'installation continue normalement.</li>
+</ol>
+<div class="attention"><b>Ne touchez pas « Ne pas installer l'appli ».</b> « Analyser l'appli » fonctionne aussi, mais l'appli est alors envoyée à Google et l'attente peut être longue avec une connexion faible.</div>
+
+<h3>Cas B : « Bloquée par Play Protect »</h3>
+<p>Sur d'autres téléphones, <b>Google Play Protect</b> affiche une fenêtre du genre <b>« Appli bloquée pour protéger votre appareil »</b> ou <b>« Bloquée par Play Protect »</b>. Elle ne montre souvent que <span class="bouton">OK</span> : <b>ne touchez pas OK</b>, sinon l'installation est annulée.</p>
 <div class="attention"><b>Le bouton « Installer quand même » est caché.</b> Il apparaît seulement quand on ouvre le détail et qu'on fait défiler la fenêtre.</div>
 <ol>
 <li>Dans la fenêtre de Google, touchez <span class="bouton">Plus de détails</span> (ou la petite flèche <b>⌄</b>).</li>
