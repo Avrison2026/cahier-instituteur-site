@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L’Espace Directeur en images — Cahier de l'instituteur</title>
+<meta name="description" content="8 tutoriels en images : devenir directeur, rattacher sa classe, accepter ses enseignants, tableau de bord, journaux, rapport mensuel, documents de l’école, liste nominative du personnel.">
+<style>
+  :root{--marine:#0F1F4D;--orange:#ef7f1a;--vert:#176B63;--texte:#1F2A44;--texte-doux:#5A6478;--carte:#FFFFFF;--bordure:#E3E8EF;--fond:#F5F7FA;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--fond);color:var(--texte);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;}
+  .wrap{max-width:720px;margin:0 auto;padding:0 16px 70px;}
+  header{background:var(--marine);color:#fff;padding:40px 16px 28px;}
+  header .inner{max-width:720px;margin:0 auto;}
+  header h1{font-size:1.55rem;margin:0 0 8px;line-height:1.3;}
+  header p{color:rgba(255,255,255,.8);margin:0;font-size:.95rem;}
+  h2{font-size:1.18rem;color:var(--marine);margin:38px 0 10px;padding-top:6px;border-top:3px solid var(--orange);}
+  p,li{font-size:.98rem;}
+  .maj{color:var(--texte-doux);font-size:.85rem;margin-top:14px;}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.92rem;background:var(--carte);}
+  th,td{text-align:left;padding:9px 10px;border:1px solid var(--bordure);vertical-align:top;}
+  th{background:#EEF2F8;color:var(--marine);font-size:.85rem;}
+  .defilement{overflow-x:auto;}
+  ol,ul{padding-left:22px;}
+  li{margin:6px 0;}
+  li > ul,li > ol{margin:4px 0;}
+  .sommaire{background:var(--carte);border:1px solid var(--bordure);border-radius:10px;padding:12px 18px;margin:18px 0;}
+  .sommaire ol{margin:6px 0;}
+  a{color:var(--marine);}
+  footer{padding:30px 16px 50px;color:var(--texte-doux);font-size:.88rem;text-align:center;}
+  @media print{header{background:none;color:#000;padding:0 0 10px;}header p{color:#333;}body{background:#fff;}h2{break-after:avoid;}table{break-inside:avoid;}.sommaire,footer{display:none;}}
+
+
+  .tuto{background:var(--carte);border:1px solid var(--bordure);border-radius:12px;padding:6px 18px 18px;margin:26px 0;}
+  .tuto h2{border-top:none;margin-top:14px;}
+  .accroche{color:var(--texte-doux);margin-top:-4px;}
+  .duree{display:inline-block;background:#EEF2F8;color:var(--marine);border-radius:20px;padding:1px 10px;font-size:.8rem;margin-left:6px;}
+  .etapes{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+  .etape{margin:0;}
+  .etape .num{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;
+    align-items:center;justify-content:center;font-size:.85rem;margin-right:6px;}
+  .etape b{color:var(--marine);}
+  .etape p{margin:6px 0 10px;font-size:.93rem;}
+  .ecran{position:relative;max-width:260px;margin:0 auto;border-radius:14px;overflow:hidden;border:1px solid var(--bordure);
+    box-shadow:0 2px 10px rgba(15,31,77,.08);}
+  .ecran img{display:block;width:100%;height:auto;}
+  .zone{position:absolute;border:3px solid var(--orange);border-radius:8px;box-shadow:0 0 0 2000px rgba(15,31,77,.10);}
+  .note{background:#FFF6EC;border:1px solid #F7D3AE;border-radius:10px;padding:10px 14px;font-size:.92rem;}
+  @media(max-width:600px){.etapes{grid-template-columns:1fr;}}
+  @media print{.tuto{break-inside:avoid;border:none;padding:0;}.zone{box-shadow:none;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <h1>L’Espace Directeur en images</h1>
+    <p>8 tutoriels pas à pas · directeurs et enseignants · Cahier de l’instituteur</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="maj">Mis à jour le 15 décembre 2026 · les écrans montrent une école fictive</p>
+  <p class="note">Le cadre orange montre l’endroit à toucher. Le directeur lit les données de ses classes <b>sans pouvoir les modifier</b> ; chaque enseignant reste propriétaire de ses données. Pour tout comprendre en détail, lisez aussi <a href="../espace-directeur/">le guide complet de l’Espace Directeur</a>.</p>
+  <div class="sommaire"><b>Sommaire</b><ol><li><a href="#devenir-directeur">Devenir directeur dans l&#x27;appli</a></li><li><a href="#rattacher-sa-classe">Rattacher sa classe à son directeur</a></li><li><a href="#accepter-ses-enseignants">Donner le code et accepter ses enseignants</a></li><li><a href="#suivre-son-ecole">Suivre son école : tableau de bord et classes</a></li><li><a href="#viser-les-journaux">Viser les journaux de classe</a></li><li><a href="#rapport-mensuel">Préparer le rapport mensuel</a></li><li><a href="#documents-de-l-ecole">Produire les documents de l&#x27;école</a></li><li><a href="#liste-nominative">Liste nominative du personnel</a></li></ol></div>
+<section class="tuto" id="devenir-directeur">
+  <h2>1. Devenir directeur dans l&#x27;appli<span class="duree">2 min</span></h2>
+  <p class="accroche">Le directeur demande son rôle une fois ; il voit ensuite son école en lecture seule.</p>
+  <ol class="etapes">
+      <li class="etape"><span class="num">1</span><b>Ouvrez l&#x27;Espace Directeur</b>
+        <p>Sur l&#x27;accueil, touchez le menu (les trois points en haut à droite), puis « Espace Directeur ».</p>
+        <div class="ecran"><img src="img/directeur-1.png" alt="Ouvrez l&#x27;Espace Directeur" loading="lazy" width="585" height="1266"><span class="zone" style="left:2.1%;top:21.7%;width:72.9%;height:6.6%"></span></div></li>
+      <li class="etape"><span class="num">2</span><b>« Demander le rôle Directeur »</b>
+        <p>Touchez « Demander le rôle Directeur ». Seul le directeur de l&#x27;école fait cette demande.</p>
+        <div class="ecran"><img src="img/role-2.png" alt="« Demander le rôle Directeur »" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:27.1%;width:84.6%;height:6.5%"></span></div></li>
+      <li class="etape"><span class="num">3</span><b>Joignez une preuve</b>
+        <p>Remplissez l&#x27;école, puis choisissez une preuve : la photo de l&#x27;avis de nomination, ou le contact du conseiller pédagogique.</p>
+        <div class="ecran"><img src="img/role-3.png" alt="Joignez une preuve" loading="lazy" width="585" height="1266"><span class="zone" style="left:4.1%;top:58.2%;width:91.8%;height:6.6%"></span></div></li>
+      <li class="etape"><span class="num">4</span><b>Envoyez la demande</b>
+        <p>Touchez « Envoyer la demande ». Après vérification, le rôle est accordé et l&#x27;Espace Directeur s&#x27;ouvre avec ses 5 onglets.</p>
+        <div class="ecran"><img src="img/role-4.png" alt="Envoyez la demande" loading="lazy" width="585" height="1266"><span class="zone" style="left:4.1%;top:91.6%;width:91.8%;height:6.5%"></span></div></li>
+  </ol>
+</section>
+<section class="tuto" id="rattacher-sa-classe">
+  <h2>2. Rattacher sa classe à son directeur<span class="duree">1 min</span></h2>
+  <p class="accroche">L&#x27;enseignant relie sa classe à son école ; il reste propriétaire de ses données.</p>
+  <ol class="etapes">
+      <li class="etape"><span class="num">1</span><b>Ouvrez l&#x27;Espace Directeur</b>
+        <p>Sur l&#x27;accueil, touchez le menu (les trois points en haut à droite), puis « Espace Directeur ».</p>
+        <div class="ecran"><img src="img/directeur-1.png" alt="Ouvrez l&#x27;Espace Directeur" loading="lazy" width="585" height="1266"><span class="zone" style="left:2.1%;top:21.7%;width:72.9%;height:6.6%"></span></div></li>
+      <li class="etape"><span class="num">2</span><b>« Rattacher une classe »</b>
+        <p>Dans la carte « Rattacher ma classe à mon établissement », touchez « Rattacher une classe ».</p>
+        <div class="ecran"><img src="img/rattacher-2.png" alt="« Rattacher une classe »" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:52.1%;width:84.6%;height:6.5%"></span></div></li>
+      <li class="etape"><span class="num">3</span><b>Classe et code</b>
+        <p>Choisissez votre classe et tapez le code de l&#x27;établissement donné par votre directeur.</p>
+        <div class="ecran"><img src="img/rattacher-3.png" alt="Classe et code" loading="lazy" width="585" height="1266"><span class="zone" style="left:4.1%;top:17.9%;width:91.8%;height:7.8%"></span></div></li>
+      <li class="etape"><span class="num">4</span><b>Acceptez, puis envoyez</b>
+        <p>Lisez ce qui sera partagé, cochez « J&#x27;accepte », puis « Envoyer la demande ». Le directeur la confirme ensuite.</p>
+        <div class="ecran"><img src="img/rattacher-4.png" alt="Acceptez, puis envoyez" loading="lazy" width="585" height="1266"><span class="zone" style="left:4.1%;top:73.1%;width:91.8%;height:6.5%"></span></div></li>
+  </ol>
+</section>
+<section class="tuto" id="accepter-ses-enseignants">
+  <h2>3. Donner le code et accepter ses enseignants<span class="duree">1 min</span></h2>
+  <p class="accroche">Le directeur partage le code de l&#x27;école puis confirme chaque classe.</p>
+  <ol class="etapes">
+      <li class="etape"><span class="num">1</span><b>« Code de l&#x27;établissement »</b>
+        <p>En haut de l&#x27;Espace Directeur, touchez « Code de l&#x27;établissement ».</p>
+        <div class="ecran"><img src="img/code-1.png" alt="« Code de l&#x27;établissement »" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:21.0%;width:84.6%;height:7.1%"></span></div></li>
+      <li class="etape"><span class="num">2</span><b>Partagez le code</b>
+        <p>Touchez « Partager » pour l&#x27;envoyer à vos enseignants (WhatsApp…). « Renouveler » rend l&#x27;ancien code inutilisable.</p>
+        <div class="ecran"><img src="img/code-2.png" alt="Partagez le code" loading="lazy" width="585" height="1266"><span class="zone" style="left:60.4%;top:58.9%;width:23.2%;height:4.7%"></span></div></li>
+      <li class="etape"><span class="num">3</span><b>Confirmez les demandes</b>
+        <p>Onglet « Enseignants » : touchez « Confirmer » pour chaque classe. « Retirer » met fin à un rattachement.</p>
+        <div class="ecran"><img src="img/code-3.png" alt="Confirmez les demandes" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:60.4%;width:30.4%;height:6.5%"></span></div></li>
+  </ol>
+</section>
+<section class="tuto" id="suivre-son-ecole">
+  <h2>4. Suivre son école : tableau de bord et classes<span class="duree">1 min</span></h2>
+  <p class="accroche">Effectifs, réussite par niveau et résultats de chaque classe, sans rien modifier.</p>
+  <ol class="etapes">
+      <li class="etape"><span class="num">1</span><b>Le tableau de bord</b>
+        <p>Effectifs (filles, garçons), réussite par niveau, alertes et avancement de la saisie des notes.</p>
+        <div class="ecran"><img src="img/ecole-1.png" alt="Le tableau de bord" loading="lazy" width="585" height="1266"><span class="zone" style="left:17.4%;top:38.2%;width:32.3%;height:2.7%"></span></div></li>
+      <li class="etape"><span class="num">2</span><b>Onglet « Classes »</b>
+        <p>Chaque classe rattachée : enseignant, effectif, moyenne et dernier contact. Touchez une classe.</p>
+        <div class="ecran"><img src="img/ecole-2.png" alt="Onglet « Classes »" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:49.3%;width:84.6%;height:11.7%"></span></div></li>
+      <li class="etape"><span class="num">3</span><b>Les résultats de la classe</b>
+        <p>Choisissez la composition. Sans l&#x27;accord de l&#x27;enseignant, seuls les chiffres s&#x27;affichent, jamais les noms.</p>
+        <div class="ecran"><img src="img/ecole-3.png" alt="Les résultats de la classe" loading="lazy" width="585" height="1266"><span class="zone" style="left:4.1%;top:8.5%;width:91.8%;height:5.7%"></span></div></li>
+  </ol>
+</section>
+<section class="tuto" id="viser-les-journaux">
+  <h2>5. Viser les journaux de classe<span class="duree">1 min</span></h2>
+  <p class="accroche">Les enseignants envoient leur journal ; le directeur le lit et le vise.</p>
+  <ol class="etapes">
+      <li class="etape"><span class="num">1</span><b>Onglet « Journaux »</b>
+        <p>Le chiffre indique les journaux à viser. Les enseignants les envoient avec « Soumettre à la direction ».</p>
+        <div class="ecran"><img src="img/journaux-1.png" alt="Onglet « Journaux »" loading="lazy" width="585" height="1266"><span class="zone" style="left:50.9%;top:38.2%;width:24.9%;height:2.7%"></span></div></li>
+      <li class="etape"><span class="num">2</span><b>Ouvrez un journal</b>
+        <p>Touchez la classe marquée « À viser » : séances de la semaine et présence de la classe.</p>
+        <div class="ecran"><img src="img/journaux-2.png" alt="Ouvrez un journal" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:55.7%;width:84.6%;height:4.0%"></span></div></li>
+      <li class="etape"><span class="num">3</span><b>« Viser » ou « À revoir »</b>
+        <p>Touchez « Viser », ou « À revoir » avec un mot pour l&#x27;enseignant. Rien n&#x27;est modifié chez lui.</p>
+        <div class="ecran"><img src="img/journaux-3.png" alt="« Viser » ou « À revoir »" loading="lazy" width="585" height="1266"><span class="zone" style="left:51.3%;top:92.1%;width:45.6%;height:6.5%"></span></div></li>
+  </ol>
+</section>
+<section class="tuto" id="rapport-mensuel">
+  <h2>6. Préparer le rapport mensuel<span class="duree">2 min</span></h2>
+  <p class="accroche">Le rapport du mois, prérempli, même sans connexion, en PDF et Word.</p>
+  <ol class="etapes">
+      <li class="etape"><span class="num">1</span><b>Onglet « Documents »</b>
+        <p>Dans la carte « Rapport mensuel du directeur », touchez « Ouvrir ».</p>
+        <div class="ecran"><img src="img/rapport-1.png" alt="Onglet « Documents »" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:42.5%;width:29.4%;height:6.5%"></span></div></li>
+      <li class="etape"><span class="num">2</span><b>Le rapport du mois</b>
+        <p>Touchez « Commencer le rapport du mois ». « Autre mois » ouvre un mois passé.</p>
+        <div class="ecran"><img src="img/rapport-2.png" alt="Le rapport du mois" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:25.8%;width:78.2%;height:6.5%"></span></div></li>
+      <li class="etape"><span class="num">3</span><b>Complétez les rubriques</b>
+        <p>Effectifs, personnel et école sont déjà remplis. Complétez ce qui manque ; tout est gardé sur le téléphone.</p>
+        <div class="ecran"><img src="img/rapport-3.png" alt="Complétez les rubriques" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:13.6%;width:84.6%;height:6.9%"></span></div></li>
+      <li class="etape"><span class="num">4</span><b>Enregistrez, puis finalisez</b>
+        <p>« Enregistrer » l&#x27;envoie. « Finaliser » le fige ; il sort alors en PDF et Word.</p>
+        <div class="ecran"><img src="img/rapport-4.png" alt="Enregistrez, puis finalisez" loading="lazy" width="585" height="1266"><span class="zone" style="left:51.3%;top:92.3%;width:44.6%;height:6.5%"></span></div></li>
+  </ol>
+</section>
+<section class="tuto" id="documents-de-l-ecole">
+  <h2>7. Produire les documents de l&#x27;école<span class="duree">1 min</span></h2>
+  <p class="accroche">Feuille de résultats, effectifs, statistiques, Fiche 4 et PACC.</p>
+  <ol class="etapes">
+      <li class="etape"><span class="num">1</span><b>Choisissez la période</b>
+        <p>Onglet « Documents », « Période des documents » : l&#x27;année entière ou une composition.</p>
+        <div class="ecran"><img src="img/docs-1.png" alt="Choisissez la période" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:42.5%;width:84.6%;height:5.7%"></span></div></li>
+      <li class="etape"><span class="num">2</span><b>PDF ou Excel</b>
+        <p>Feuille de résultats, effectifs, récapitulatif, statistiques, rapport consolidé : touchez « PDF » ou « Excel ».</p>
+        <div class="ecran"><img src="img/docs-2.png" alt="PDF ou Excel" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:42.5%;width:23.7%;height:6.0%"></span></div></li>
+      <li class="etape"><span class="num">3</span><b>Fiche 4 et PACC</b>
+        <p>« Ouvrir » sur la Fiche 4 (pyramide de l&#x27;école) ou le PACC (plan d&#x27;action du COGES).</p>
+        <div class="ecran"><img src="img/docs-3.png" alt="Fiche 4 et PACC" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:59.1%;width:84.6%;height:6.5%"></span></div></li>
+      <li class="etape"><span class="num">4</span><b>Complétez, puis imprimez</b>
+        <p>La Fiche 4 reprend la liste du personnel. Complétez vacation, malades, RPL, puis « PDF » ou « Word ».</p>
+        <div class="ecran"><img src="img/docs-4.png" alt="Complétez, puis imprimez" loading="lazy" width="585" height="1266"><span class="zone" style="left:34.7%;top:22.0%;width:27.5%;height:6.5%"></span></div></li>
+  </ol>
+</section>
+<section class="tuto" id="liste-nominative">
+  <h2>8. Liste nominative du personnel<span class="duree">2 min</span></h2>
+  <p class="accroche">Chaque enseignant envoie sa fiche ; le directeur imprime la liste de l&#x27;école.</p>
+  <ol class="etapes">
+      <li class="etape"><span class="num">1</span><b>« Ma fiche du personnel »</b>
+        <p>L&#x27;enseignant ouvre l&#x27;Espace Directeur et touche « Ma fiche du personnel ».</p>
+        <div class="ecran"><img src="img/perso-1.png" alt="« Ma fiche du personnel »" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:79.4%;width:84.6%;height:6.0%"></span></div></li>
+      <li class="etape"><span class="num">2</span><b>Envoyez la fiche</b>
+        <p>Matricule, emploi, dates, contacts, puis « Envoyer au directeur ». La classe et l&#x27;effectif sont repris seuls.</p>
+        <div class="ecran"><img src="img/perso-2.png" alt="Envoyez la fiche" loading="lazy" width="585" height="1266"><span class="zone" style="left:51.3%;top:89.3%;width:44.6%;height:8.8%"></span></div></li>
+      <li class="etape"><span class="num">3</span><b>Le directeur ouvre la liste</b>
+        <p>Onglet « Documents », carte « Liste nominative du personnel » : « Voir ».</p>
+        <div class="ecran"><img src="img/perso-3.png" alt="Le directeur ouvre la liste" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:59.1%;width:24.9%;height:6.5%"></span></div></li>
+      <li class="etape"><span class="num">4</span><b>En-tête, puis document</b>
+        <p>« Compléter l&#x27;en-tête » de l&#x27;école, puis le document en PDF, Excel ou Word.</p>
+        <div class="ecran"><img src="img/perso-4.png" alt="En-tête, puis document" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.7%;top:25.5%;width:52.2%;height:5.7%"></span></div></li>
+  </ol>
+</section>
+</div>
+
+<footer>
+  <p>Une question ? <a href="mailto:contact@cahier-de-l-instituteur.com">contact@cahier-de-l-instituteur.com</a></p>
+  <p><a href="../../#tutoriels">← Tous les tutoriels</a></p>
+</footer>
+</body>
+</html>
