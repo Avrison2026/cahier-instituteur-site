@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Identifiant et mot de passe — Cahier de l'instituteur</title>
+<meta name="description" content="Choisissez votre mot de passe et votre identifiant pour retrouver votre compte du Cahier de l’instituteur sur un nouveau téléphone, et verrouillez l’application par empreinte. Tutoriel en images.">
+<style>
+  :root{--marine:#0F1F4D;--orange:#ef7f1a;--vert:#176B63;--texte:#1F2A44;--texte-doux:#5A6478;--carte:#FFFFFF;--bordure:#E3E8EF;--fond:#F5F7FA;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--fond);color:var(--texte);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;}
+  .wrap{max-width:720px;margin:0 auto;padding:0 16px 70px;}
+  header{background:var(--marine);color:#fff;padding:40px 16px 28px;}
+  header .inner{max-width:720px;margin:0 auto;}
+  header h1{font-size:1.55rem;margin:0 0 8px;line-height:1.3;}
+  header p{color:rgba(255,255,255,.8);margin:0;font-size:.95rem;}
+  h2{font-size:1.18rem;color:var(--marine);margin:38px 0 10px;padding-top:6px;border-top:3px solid var(--orange);}
+  p,li{font-size:.98rem;}
+  .maj{color:var(--texte-doux);font-size:.85rem;margin-top:14px;}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.92rem;background:var(--carte);}
+  th,td{text-align:left;padding:9px 10px;border:1px solid var(--bordure);vertical-align:top;}
+  th{background:#EEF2F8;color:var(--marine);font-size:.85rem;}
+  .defilement{overflow-x:auto;}
+  ol,ul{padding-left:22px;}
+  li{margin:6px 0;}
+  li > ul,li > ol{margin:4px 0;}
+  .sommaire{background:var(--carte);border:1px solid var(--bordure);border-radius:10px;padding:12px 18px;margin:18px 0;}
+  .sommaire ol{margin:6px 0;}
+  a{color:var(--marine);}
+  footer{padding:30px 16px 50px;color:var(--texte-doux);font-size:.88rem;text-align:center;}
+  @media print{header{background:none;color:#000;padding:0 0 10px;}header p{color:#333;}body{background:#fff;}h2{break-after:avoid;}table{break-inside:avoid;}.sommaire,footer{display:none;}}
+
+
+  .tuto{background:var(--carte);border:1px solid var(--bordure);border-radius:12px;padding:6px 18px 18px;margin:26px 0;}
+  .tuto h2{border-top:none;margin-top:14px;}
+  .accroche{color:var(--texte-doux);margin-top:-4px;}
+  .duree{display:inline-block;background:#EEF2F8;color:var(--marine);border-radius:20px;padding:1px 10px;font-size:.8rem;margin-left:6px;}
+  .etapes{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+  .etape{margin:0;}
+  .etape .num{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;
+    align-items:center;justify-content:center;font-size:.85rem;margin-right:6px;}
+  .etape b{color:var(--marine);}
+  .etape p{margin:6px 0 10px;font-size:.93rem;}
+  .ecran{position:relative;max-width:260px;margin:0 auto;border-radius:14px;overflow:hidden;border:1px solid var(--bordure);
+    box-shadow:0 2px 10px rgba(15,31,77,.08);}
+  .ecran img{display:block;width:100%;height:auto;}
+  .zone{position:absolute;border:3px solid var(--orange);border-radius:8px;box-shadow:0 0 0 2000px rgba(15,31,77,.10);}
+  .note{background:#FFF6EC;border:1px solid #F7D3AE;border-radius:10px;padding:10px 14px;font-size:.92rem;}
+  @media(max-width:600px){.etapes{grid-template-columns:1fr;}}
+  @media print{.tuto{break-inside:avoid;border:none;padding:0;}.zone{box-shadow:none;}}
+
+  .faq h3{color:var(--marine);font-size:1rem;margin:18px 0 4px;}
+  .faq p{margin:0 0 8px;}
+  .chiffres{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0;}
+  .chiffres div{background:var(--carte);border:1px solid var(--bordure);border-radius:12px;padding:12px;text-align:center;}
+  .chiffres b{display:block;font-size:1.35rem;color:var(--marine);}
+  .chiffres span{font-size:.85rem;color:var(--texte-doux);}
+  @media(max-width:600px){.chiffres{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <h1>Identifiant et mot de passe</h1>
+    <p>Protégez votre compte et retrouvez-le sur un nouveau téléphone · Cahier de l’instituteur</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="maj">Mis à jour le 16 décembre 2026 · version 2.0.12 · les écrans montrent un compte fictif</p>
+  <div class="chiffres">
+    <div><b>2 minutes</b><span>pour choisir votre mot de passe</span></div>
+    <div><b>Tout vous suit</b><span>classes, élèves, notes et abonnement</span></div>
+    <div><b>Empreinte</b><span>pour verrouiller l’application (facultatif)</span></div>
+  </div>
+  <p class="note">Le cadre orange montre l’endroit à toucher. Il faut la version <b>2.0.12</b> de l’application : si vous ne trouvez pas « Identifiant et mot de passe » dans les Réglages, mettez d’abord l’application à jour. <b>Notez votre identifiant et votre mot de passe dans un endroit sûr.</b></p>
+  <div class="sommaire"><b>Sommaire</b><ol><li><a href="#mot-de-passe">Choisir votre mot de passe</a></li><li><a href="#identifiant">Choisir un identifiant facile à retenir (facultatif)</a></li><li><a href="#verrouiller">Verrouiller l’application (facultatif)</a></li><li><a href="#nouveau-telephone">Retrouver votre compte sur un nouveau téléphone</a></li><li><a href="#questions">Questions fréquentes</a></li></ol></div>
+<section class="tuto" id="mot-de-passe">
+  <h2>1. Choisir votre mot de passe<span class="duree">2 minutes</span></h2>
+  <p class="accroche">À faire une seule fois, sur le téléphone que vous utilisez déjà.</p>
+  <ol class="etapes">
+      <li class="etape"><span class="num">1</span><b>Ouvrir « Identifiant et mot de passe »</b>
+        <p>Touchez « Réglages » en bas de l’écran. Dans la rubrique « Données », touchez « Identifiant et mot de passe ».</p>
+        <div class="ecran"><img src="img/compte-1.png" alt="Ouvrir « Identifiant et mot de passe »" loading="lazy" width="585" height="1266"><span class="zone" style="left:4.1%;top:44.8%;width:91.8%;height:10.1%"></span></div></li>
+      <li class="etape"><span class="num">2</span><b>Votre identifiant</b>
+        <p>En haut s’affiche votre identifiant, sous la forme CI-XXXX-XXXX. Il est créé automatiquement pour votre compte. Le petit bouton à droite le copie.</p>
+        <div class="ecran"><img src="img/compte-2.png" alt="Votre identifiant" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:14.1%;width:71.3%;height:3.1%"></span></div></li>
+      <li class="etape"><span class="num">3</span><b>Choisir le mot de passe</b>
+        <p>Tapez un mot de passe d’au moins 8 caractères, retapez-le dans la case du dessous, puis touchez « Enregistrer ». « Afficher » permet de vérifier ce que vous avez tapé.</p>
+        <div class="ecran"><img src="img/compte-3.png" alt="Choisir le mot de passe" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:69.2%;width:83.6%;height:6.2%"></span></div></li>
+  </ol>
+</section>
+<section class="tuto" id="identifiant">
+  <h2>2. Choisir un identifiant facile à retenir (facultatif)<span class="duree">1 minute</span></h2>
+  <p class="accroche">Remplacez CI-XXXX-XXXX par un identifiant à vous, par exemple aya.koffi.</p>
+  <ol class="etapes">
+      <li class="etape"><span class="num">1</span><b>« Choisir mon identifiant »</b>
+        <p>Une fois le mot de passe enregistré, touchez « Choisir mon identifiant », sous votre identifiant.</p>
+        <div class="ecran"><img src="img/compte-4.png" alt="« Choisir mon identifiant »" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:18.5%;width:58.6%;height:5.7%"></span></div></li>
+      <li class="etape"><span class="num">2</span><b>Taper le nouvel identifiant</b>
+        <p>6 à 30 caractères : lettres sans accent, chiffres, point ou tiret, sans espace. Il doit être libre (personne d’autre ne l’utilise). Tapez aussi votre mot de passe, puis touchez « Enregistrer ».</p>
+        <div class="ecran"><img src="img/compte-5.png" alt="Taper le nouvel identifiant" loading="lazy" width="585" height="1266"><span class="zone" style="left:51.4%;top:67.5%;width:32.1%;height:6.5%"></span></div></li>
+      <li class="etape"><span class="num">3</span><b>C’est fait</b>
+        <p>Votre nouvel identifiant s’affiche. L’ancien identifiant CI-… marche toujours : vous pouvez utiliser l’un ou l’autre.</p>
+        <div class="ecran"><img src="img/compte-6.png" alt="C’est fait" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:18.5%;width:83.6%;height:4.3%"></span></div></li>
+  </ol>
+</section>
+<section class="tuto" id="verrouiller">
+  <h2>3. Verrouiller l’application (facultatif)<span class="duree">1 minute</span></h2>
+  <p class="accroche">Personne d’autre ne peut ouvrir vos classes et vos notes sur votre téléphone.</p>
+  <ol class="etapes">
+      <li class="etape"><span class="num">1</span><b>Activer le verrouillage</b>
+        <p>En bas de l’écran, activez « Verrouiller l’application ». À chaque ouverture, l’application demandera votre empreinte (ou le code du téléphone). Choisissez aussi quand verrouiller au retour : immédiatement, après 1, 5 ou 15 minutes. Si l’empreinte ne marche pas, votre mot de passe débloque l’application.</p>
+        <div class="ecran"><img src="img/compte-7.png" alt="Activer le verrouillage" loading="lazy" width="585" height="1266"><span class="zone" style="left:76.4%;top:65.2%;width:15.4%;height:5.7%"></span></div></li>
+  </ol>
+</section>
+<section class="tuto" id="nouveau-telephone">
+  <h2>4. Retrouver votre compte sur un nouveau téléphone<span class="duree">2 minutes</span></h2>
+  <p class="accroche">Téléphone changé, perdu ou réparé : vos classes, vos élèves, vos notes et votre abonnement reviennent.</p>
+  <ol class="etapes">
+      <li class="etape"><span class="num">1</span><b>« J’ai déjà un compte »</b>
+        <p>Installez l’application depuis cahier-de-l-instituteur.com. Sur l’écran « Mon profil » du premier lancement, ne remplissez rien : touchez « J’ai déjà un compte ».</p>
+        <div class="ecran"><img src="img/compte-8.png" alt="« J’ai déjà un compte »" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.9%;top:30.6%;width:84.1%;height:6.0%"></span></div></li>
+      <li class="etape"><span class="num">2</span><b>Se connecter</b>
+        <p>Tapez votre identifiant (aya.koffi ou CI-XXXX-XXXX) et votre mot de passe, puis touchez « Se connecter ». Vos classes se chargent.</p>
+        <div class="ecran"><img src="img/compte-9.png" alt="Se connecter" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:36.7%;width:83.6%;height:6.2%"></span></div></li>
+  </ol>
+</section>
+<section class="tuto faq" id="questions">
+  <h2>Questions fréquentes</h2>
+  <h3>Est-ce obligatoire ?</h3>
+  <p>Non, mais c’est fortement conseillé : sans mot de passe, il faut demander un code au service client ou à votre ancien téléphone pour retrouver votre compte.</p>
+  <h3>Où trouver « Identifiant et mot de passe » ?</h3>
+  <p>Dans Réglages, à partir de la version 2.0.12. Si vous ne le voyez pas, mettez d’abord l’application à jour.</p>
+  <h3>Qu’est-ce qui me suit sur le nouveau téléphone ?</h3>
+  <p>Vos classes, vos élèves, vos notes et votre abonnement. Les fichiers enregistrés dans « Mes documents » et vos réglages d’affichage restent sur l’ancien téléphone.</p>
+  <h3>Et mon ancien téléphone ?</h3>
+  <p>Le nouveau téléphone remplace l’ancien : c’est un changement d’appareil. L’ancien téléphone n’a plus accès au compte.</p>
+  <h3>J’ai déjà créé une classe sur le nouveau téléphone.</h3>
+  <p>Le nouveau téléphone doit être neuf dans l’application : ne créez aucune classe avant de vous connecter. Si c’est déjà fait, contactez le service client.</p>
+  <h3>J’ai oublié mon mot de passe.</h3>
+  <p>Contactez le service client. Il vous donnera un mot de passe temporaire ; l’application vous demandera ensuite d’en choisir un nouveau.</p>
+  <h3>Je me suis trompé plusieurs fois.</h3>
+  <p>Après trop d’essais faux, la connexion est bloquée pendant une heure. Réessayez ensuite, ou contactez le service client.</p>
+  <h3>Mon empreinte est-elle envoyée quelque part ?</h3>
+  <p>Non. Votre empreinte reste dans le téléphone : l’application ne la voit jamais.</p>
+  <h3>Puis-je changer mon mot de passe ?</h3>
+  <p>Oui, au même endroit : tapez le mot de passe actuel, puis le nouveau deux fois, et touchez « Enregistrer ».</p>
+  <p class="note">Ne donnez votre mot de passe à personne : <b>le service client ne vous le demandera jamais.</b></p>
+</section>
+</div>
+
+<footer>
+  <p>Une question ? <a href="mailto:contact@cahier-de-l-instituteur.com">contact@cahier-de-l-instituteur.com</a></p>
+  <p><a href="../../#tutoriels">← Tous les tutoriels</a></p>
+</footer>
+</body>
+</html>
