@@ -4,36 +4,36 @@
  "version_code": 46,
  "version": "2.0.12",
  "tag": "v2.0.12",
- "date_publication": "2026-12-19T08:04:44Z",
+ "date_publication": "2026-12-22T22:16:53Z",
  "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.12/cahier-instituteur.apk",
- "taille_octets": 105832514,
- "sha256": "a6681f723e6ca646a198b8868712c384753ec42d1b3f23daacda888c08a99687",
+ "taille_octets": 106653066,
+ "sha256": "60ec0b1a7c5400f367aaa4a968467db92327f33c091fc1c3aa96fcedf4305add",
  "certificats_sha256": [
   "39c6bb9d23fa1470a470b1dd906e6935ae145ce199f847285819bc57c587d563"
  ],
  "min_sdk": 24,
  "nouveautes": [
-  "Accueil refait : votre classe du jour en tête, l'appel et la fiche du moment à portée de main",
-  "Fiches approfondies (Pro Max) : choix Standard ou Approfondie, du CP2 au CM2",
-  "Cantine refaite : livraisons, fiche de tas, stock suivi d'octobre à juillet, envoi au directeur",
-  "Maternelle : situation d'apprentissage modifiable, « Préscolaire de… » sur les fiches",
-  "Taille d'affichage au choix : compacte, réduite, normale ou grande",
-  "En-tête des fiches plus compact",
-  "Résultats de tous les élèves à une composition (officielle ou mensuelle), 1, 2 ou 4 par feuille",
-  "PNAPAS maths : groupes de niveau en 45 min, fiches officielles de collecte, « Fabriquer son matériel »",
-  "Registre d'appel : Tous présents, retards, alerte d'absences répétées aux parents",
+  "Nouvelles couleurs : l'application et son icône passent au bleu ciel",
+  "Remédiation PNAPAS : le plan de session de la semaine d'abord, sans date à choisir",
+  "Plan de session entièrement modifiable : dates, heures, objectifs, activités, durées",
+  "Classe de remédiation : son plan et le suivi du groupe dans « Mes classes »",
+  "Accueil : huit outils dans une seule carte, à choisir vous-même",
+  "Cantine : écrans plus clairs, aucun jour pendant les congés, les 5 tableaux dans le Bilan",
+  "Images des fiches : troisième choix « Aucune »",
+  "Recherche de l'accueil élargie : tutoriels, dictionnaire, dictées, élèves, réglages",
+  "Fiches approfondies (Pro Max) : de la petite section au CM2",
   "Compte : identifiant et mot de passe, verrouillage par empreinte"
  ],
  "apks_architectures": {
   "arm64-v8a": {
    "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.12/cahier-instituteur-arm64-v8a.apk",
-   "taille_octets": 69656413,
-   "sha256": "2ad97eaf90b429aa7ba5a6e1ed310a416bf56a4b409804c8f3d0c3c4c08f3a2a"
+   "taille_octets": 70247589,
+   "sha256": "64b89379cd83912483f2183ac268cbed4e03c1384746289b1859ad5e1e621ab5"
   },
   "armeabi-v7a": {
    "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.12/cahier-instituteur-armeabi-v7a.apk",
-   "taille_octets": 67739487,
-   "sha256": "af928f7dca88583dcfa7d6c7a104c28333a91fc1d6b9a4cd3b449a0d34cad386"
+   "taille_octets": 68428971,
+   "sha256": "21c085975512b6048d408ae7ca2ad3c0710660d95c82a2e8bda9ac528b340030"
   }
  }
 }
