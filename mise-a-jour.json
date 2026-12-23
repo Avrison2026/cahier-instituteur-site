@@ -4,36 +4,36 @@
  "version_code": 46,
  "version": "2.0.12",
  "tag": "v2.0.12",
- "date_publication": "2026-12-22T22:16:53Z",
+ "date_publication": "2026-12-23T13:34:15Z",
  "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.12/cahier-instituteur.apk",
- "taille_octets": 106653066,
- "sha256": "60ec0b1a7c5400f367aaa4a968467db92327f33c091fc1c3aa96fcedf4305add",
+ "taille_octets": 107662612,
+ "sha256": "020bd17c3bc259c92f059ab09348aa2d2654e1e122631385c41be0e5d0c5bf0a",
  "certificats_sha256": [
   "39c6bb9d23fa1470a470b1dd906e6935ae145ce199f847285819bc57c587d563"
  ],
  "min_sdk": 24,
  "nouveautes": [
-  "Nouvelles couleurs : l'application et son icône passent au bleu ciel",
-  "Remédiation PNAPAS : le plan de session de la semaine d'abord, sans date à choisir",
-  "Plan de session entièrement modifiable : dates, heures, objectifs, activités, durées",
-  "Classe de remédiation : son plan et le suivi du groupe dans « Mes classes »",
-  "Accueil : huit outils dans une seule carte, à choisir vous-même",
-  "Cantine : écrans plus clairs, aucun jour pendant les congés, les 5 tableaux dans le Bilan",
-  "Images des fiches : troisième choix « Aucune »",
-  "Recherche de l'accueil élargie : tutoriels, dictionnaire, dictées, élèves, réglages",
-  "Fiches approfondies (Pro Max) : de la petite section au CM2",
-  "Compte : identifiant et mot de passe, verrouillage par empreinte"
+  "Emploi du temps : choisissez la semaine, chaque cours montre sa leçon du programme",
+  "« Préparer » depuis l'emploi du temps : la fiche s'ouvre déjà commencée",
+  "Images des fiches : réduire, agrandir ou supprimer chaque image avant de valider",
+  "Remédiation PNAPAS : Groupe 1 et Groupe 2, en français et en mathématiques",
+  "Plan de session PNAPAS : toute la semaine sur une seule page",
+  "Formation continue : une seule carte « Remédiation PNAPAS »",
+  "Écriture plus régulière dans tous les écrans",
+  "35 tutoriels à jour, avec de nouvelles images",
+  "Couleurs bleues, huit outils sur l'accueil, cantine plus claire",
+  "Fiches approfondies (Pro Max) : de la petite section au CM2"
  ],
  "apks_architectures": {
   "arm64-v8a": {
    "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.12/cahier-instituteur-arm64-v8a.apk",
-   "taille_octets": 70247589,
-   "sha256": "64b89379cd83912483f2183ac268cbed4e03c1384746289b1859ad5e1e621ab5"
+   "taille_octets": 71207983,
+   "sha256": "a32eb1860aa71d27472c8644a4f8ddef39bcbf405454c73f2b52942f10479752"
   },
   "armeabi-v7a": {
    "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.12/cahier-instituteur-armeabi-v7a.apk",
-   "taille_octets": 68428971,
-   "sha256": "21c085975512b6048d408ae7ca2ad3c0710660d95c82a2e8bda9ac528b340030"
+   "taille_octets": 69372981,
+   "sha256": "377863e6546a6abe64ca185d1bb5b08ec7131b5a1da1d18c3f67971f97c51623"
   }
  }
 }
