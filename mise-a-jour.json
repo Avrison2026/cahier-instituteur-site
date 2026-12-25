@@ -4,36 +4,38 @@
  "version_code": 46,
  "version": "2.0.12",
  "tag": "v2.0.12",
- "date_publication": "2026-12-23T13:34:15Z",
+ "date_publication": "2026-12-25T12:30:05Z",
  "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.12/cahier-instituteur.apk",
- "taille_octets": 107662612,
- "sha256": "020bd17c3bc259c92f059ab09348aa2d2654e1e122631385c41be0e5d0c5bf0a",
+ "taille_octets": 108219790,
+ "sha256": "8b4d10514fb9ef2b8efc0064555c21a408d4e2abb4ff073393bed9b3cb9f7f38",
  "certificats_sha256": [
   "39c6bb9d23fa1470a470b1dd906e6935ae145ce199f847285819bc57c587d563"
  ],
  "min_sdk": 24,
  "nouveautes": [
+  "Accueil : nouvel en-tête avec la date et une barre de recherche",
+  "Cantine : ajoutez ou modifiez le nombre de rationnaires et le plat directement sur chaque jour",
+  "Cantine : boutons rapides Livraison, Imprimer, WhatsApp et Directeur",
+  "Logos de l'école et de l'IEPP sur vos documents officiels",
+  "Remédiation PNAPAS : étapes centrées, plus faciles à lire",
   "Emploi du temps : choisissez la semaine, chaque cours montre sa leçon du programme",
   "« Préparer » depuis l'emploi du temps : la fiche s'ouvre déjà commencée",
   "Images des fiches : réduire, agrandir ou supprimer chaque image avant de valider",
   "Remédiation PNAPAS : Groupe 1 et Groupe 2, en français et en mathématiques",
   "Plan de session PNAPAS : toute la semaine sur une seule page",
-  "Formation continue : une seule carte « Remédiation PNAPAS »",
-  "Écriture plus régulière dans tous les écrans",
-  "35 tutoriels à jour, avec de nouvelles images",
-  "Couleurs bleues, huit outils sur l'accueil, cantine plus claire",
-  "Fiches approfondies (Pro Max) : de la petite section au CM2"
+  "Fiches approfondies (Pro Max) : de la petite section au CM2",
+  "36 tutoriels à jour, avec de nouvelles images"
  ],
  "apks_architectures": {
   "arm64-v8a": {
    "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.12/cahier-instituteur-arm64-v8a.apk",
-   "taille_octets": 71207983,
-   "sha256": "a32eb1860aa71d27472c8644a4f8ddef39bcbf405454c73f2b52942f10479752"
+   "taille_octets": 71601321,
+   "sha256": "84c01348db1e8b8d8e1d949dd8e98e9992f6cd6b1d9e771dbee5d9cc7e341f7a"
   },
   "armeabi-v7a": {
    "url_apk": "https://github.com/Avrison2026/cahier-instituteur-site/releases/download/v2.0.12/cahier-instituteur-armeabi-v7a.apk",
-   "taille_octets": 69372981,
-   "sha256": "377863e6546a6abe64ca185d1bb5b08ec7131b5a1da1d18c3f67971f97c51623"
+   "taille_octets": 69799083,
+   "sha256": "0820787d627f5947108c2f2a9566094fdf312480bce06d4dc9f7b6eb0a416e60"
   }
  }
 }
