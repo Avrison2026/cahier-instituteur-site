@@ -1,32 +1,30 @@
-/* Page de parrainage (26/10/2026) : THEME DE L'APPLICATION (ecrans valides : StyleEcrans, CouleursApp, StyleAccueil).
-   Fond ivoire chaud, cartes blanches a ombre douce, texte vert profond, action emeraude mate, surfaces sauge et
-   menthe, accents miel. Polices de l'application (Lora pour les titres, Nunito Sans pour le texte), servies par le
-   site lui-meme. Mobile d'abord. */
-@font-face { font-family: "Lora"; src: url("fonts/Lora-Medium.ttf") format("truetype"); font-weight: 500 700; font-display: swap; }
-@font-face { font-family: "Nunito Sans"; src: url("fonts/NunitoSans-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Nunito Sans"; src: url("fonts/NunitoSans-SemiBold.ttf") format("truetype"); font-weight: 600 700; font-display: swap; }
+@font-face{font-family:'Inter';src:url('fonts/Inter-Regular.woff') format('woff');font-weight:400;font-display:swap;}
+@font-face{font-family:'Inter';src:url('fonts/Inter-Medium.woff') format('woff');font-weight:500;font-display:swap;}
+@font-face{font-family:'Inter';src:url('fonts/Inter-SemiBold.woff') format('woff');font-weight:600;font-display:swap;}
+@font-face{font-family:'Inter';src:url('fonts/Inter-Bold.woff') format('woff');font-weight:700 900;font-display:swap;}
+/* Page de parrainage : bleu ciel et police Inter, comme l'application 2.0.12 (26/12/2026). */
 
 :root {
-  --fond: #F6F3EC;          /* ivoire chaud des ecrans */
+  --fond: #EFF8FD;
   --carte: #FFFFFF;
-  --texte: #0F3F37;         /* vert profond tirant vers le teal */
-  --texte-doux: #5D6B66;
-  --action: #0E6656;        /* emeraude mat (boutons principaux) */
-  --action-fonce: #0F514B;  /* petrole fonce */
-  --petrole: #176B63;
-  --sauge: #E7F1EB;
-  --menthe: #E4F1EA;
-  --bordure: #C9D4CE;
-  --separateur: #E6EAE6;
-  --miel: #DDA23C;
-  --miel-clair: #FBEBCB;
+  --texte: #12365B;
+  --texte-doux: #56687A;
+  --action: #0271AC;
+  --action-fonce: #075985;
+  --petrole: #0271AC;
+  --sauge: #E6F4FC;
+  --menthe: #E6F4FC;
+  --bordure: #D5E6F1;
+  --separateur: #D5E6F1;
+  --miel: #D99A38;
+  --miel-clair: #FFF1D6;
   --miel-texte: #8A5A12;
   --alerte: #A3271D;
   --alerte-fond: #FBE8E6;
-  --titre: "Lora", Georgia, "Times New Roman", serif;
-  --corps: "Nunito Sans", "Segoe UI", Roboto, Arial, sans-serif;
-  --ombre: 0 4px 16px rgba(79, 90, 80, 0.08);
-  --ombre-legere: 0 2px 10px rgba(79, 90, 80, 0.06);
+  --titre: 'Inter', Georgia, "Times New Roman", serif;
+  --corps: 'Inter', "Segoe UI", Roboto, Arial, sans-serif;
+  --ombre: 0 4px 16px rgba(18,54,91,0.08);
+  --ombre-legere: 0 2px 10px rgba(18,54,91,0.06);
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -39,7 +37,7 @@ img { max-width: 100%; height: auto; display: block; }
 .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 18px; }
 
 /* barre */
-.barre { position: sticky; top: 0; z-index: 10; background: rgba(246, 243, 236, 0.95); border-bottom: 1px solid var(--separateur); padding-top: env(safe-area-inset-top); }
+.barre { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, 0.95); border-bottom: 1px solid var(--separateur); padding-top: env(safe-area-inset-top); }
 .barre-interieur { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; }
 .marque { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--texte); font-family: var(--titre); font-weight: 500; font-size: 17px; }
 .marque img { width: 36px; height: 36px; border-radius: 10px; }
@@ -51,7 +49,7 @@ img { max-width: 100%; height: auto; display: block; }
 .logo-hero { width: 92px; height: 92px; border-radius: 24px; box-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.45); margin-bottom: 16px; }
 .eyebrow { display: inline-block; font-size: 14px; font-weight: 600; color: var(--texte); background: var(--miel-clair); padding: 5px 13px; border-radius: 999px; margin-bottom: 14px; }
 .hero h1 { color: #fff; font-size: clamp(28px, 7vw, 46px); max-width: 18ch; }
-.accroche { color: #DCEFE7; font-size: 17.5px; margin: 14px 0 18px; max-width: 46ch; }
+.accroche { color: #DCE8EF; font-size: 17.5px; margin: 14px 0 18px; max-width: 46ch; }
 .niveaux { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
 .niveaux li { font-weight: 600; font-size: 14px; padding: 5px 13px; border-radius: 999px; color: var(--texte); background: rgba(255, 255, 255, 0.92); }
 
@@ -77,7 +75,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* sections */
 .section { padding: 42px 0; }
-.section.blanc { background: #FBFAF6; }
+.section.blanc { background: #F6F9FB; }
 .kicker { font-size: 12.5px; font-weight: 700; letter-spacing: 0.12em; color: var(--miel-texte); margin-bottom: 8px; }
 .section h2 { font-size: clamp(25px, 5.5vw, 34px); max-width: 24ch; }
 .chapeau { color: var(--texte-doux); font-size: 16.5px; max-width: 60ch; margin-top: 10px; }
@@ -108,7 +106,7 @@ img { max-width: 100%; height: auto; display: block; }
 .prix-detail { color: var(--texte-doux); font-size: 15.5px; }
 .prix-note { margin-top: 12px; font-size: 13.5px; font-weight: 600; color: var(--texte-doux); }
 
-.pied { background: var(--action-fonce); color: #DCEFE7; padding: 26px 0 calc(26px + env(safe-area-inset-bottom)); font-size: 14.5px; }
+.pied { background: var(--action-fonce); color: #DCE8EF; padding: 26px 0 calc(26px + env(safe-area-inset-bottom)); font-size: 14.5px; }
 .pied a { color: #fff; }
 .pied-interieur { display: grid; gap: 8px; }
 
@@ -122,3 +120,9 @@ img { max-width: 100%; height: auto; display: block; }
   .tarif { grid-template-columns: 1fr 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+
+.hero { background: linear-gradient(170deg, #BFE3F7, #EFF8FD); color: #12365B; }
+.hero h1 { color: #12365B; } .accroche { color: #3F5B75; }
+h1, h2, h3, .marque { font-weight: 700; letter-spacing: -.02em; }
+.niveaux li { background: #fff; color: #075985; border: 1px solid #CBE7F7; }
+.carte-code { box-shadow: 0 14px 34px rgba(18, 54, 91, .12); }

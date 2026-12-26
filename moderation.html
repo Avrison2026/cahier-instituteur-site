@@ -6,7 +6,12 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Modération des avis — Le Cahier de l'instituteur</title>
 <style>
-  :root { --encre:#0F1F4D; --fond:#F3F5FA; --bordure:#E1E5EF; --orange:#EF7F1A; --texte:#1A2033; --doux:#4F5670; }
+@font-face{font-family:'Inter';src:url('fonts/Inter-Regular.woff') format('woff');font-weight:400;font-display:swap;}
+@font-face{font-family:'Inter';src:url('fonts/Inter-Medium.woff') format('woff');font-weight:500;font-display:swap;}
+@font-face{font-family:'Inter';src:url('fonts/Inter-SemiBold.woff') format('woff');font-weight:600;font-display:swap;}
+@font-face{font-family:'Inter';src:url('fonts/Inter-Bold.woff') format('woff');font-weight:700 900;font-display:swap;}
+
+  :root { --encre:#0F1F4D; --fond:#EFF8FD; --bordure:#D5E6F1; --orange:#D99A38; --texte:#12365B; --doux:#4F5670; }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--fond); color:var(--texte); font:17px/1.55 system-ui,'Segoe UI',Roboto,Arial,sans-serif; }
   main { max-width: 760px; margin: 0 auto; padding: 24px 18px 60px; }
@@ -16,13 +21,13 @@
   label { font-weight:700; display:block; margin-bottom:4px; }
   input { width:100%; font:inherit; padding:11px 13px; border-radius:10px; border:1px solid #B9C2DA; }
   button { font:inherit; font-weight:700; border:0; border-radius:10px; padding:11px 16px; cursor:pointer; color:#fff; background:var(--encre); }
-  button.publier { background:#17713F; } button.masquer { background:#8A5A12; } button.supprimer { background:#B3261E; }
+  button.publier { background:#174E71; } button.masquer { background:#8A5A12; } button.supprimer { background:#B3261E; }
   button:disabled { opacity:.55; cursor:default; }
   .actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
   .meta { color:var(--doux); font-size:14.5px; }
   .etoiles { color: var(--orange); letter-spacing: 2px; font-size: 18px; }
   .texte { white-space: pre-wrap; margin: 8px 0 0; }
-  .msg { margin: 12px 0; font-weight:700; } .msg.erreur { color:#B3261E; } .msg.ok { color:#17713F; }
+  .msg { margin: 12px 0; font-weight:700; } .msg.erreur { color:#B3261E; } .msg.ok { color:#174E71; }
 </style>
 </head>
 <body>

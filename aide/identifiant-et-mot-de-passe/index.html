@@ -6,9 +6,14 @@
 <title>Identifiant et mot de passe — Cahier de l'instituteur</title>
 <meta name="description" content="Choisissez votre mot de passe et votre identifiant pour retrouver votre compte du Cahier de l’instituteur sur un nouveau téléphone, et verrouillez l’application par empreinte. Tutoriel en images.">
 <style>
-  :root{--marine:#0F1F4D;--orange:#ef7f1a;--vert:#176B63;--texte:#1F2A44;--texte-doux:#5A6478;--carte:#FFFFFF;--bordure:#E3E8EF;--fond:#F5F7FA;}
+@font-face{font-family:'Inter';src:url('../../fonts/Inter-Regular.woff') format('woff');font-weight:400;font-display:swap;}
+@font-face{font-family:'Inter';src:url('../../fonts/Inter-Medium.woff') format('woff');font-weight:500;font-display:swap;}
+@font-face{font-family:'Inter';src:url('../../fonts/Inter-SemiBold.woff') format('woff');font-weight:600;font-display:swap;}
+@font-face{font-family:'Inter';src:url('../../fonts/Inter-Bold.woff') format('woff');font-weight:700 900;font-display:swap;}
+
+  :root{--marine:#12365B;--orange:#D99A38;--vert:#0271AC;--texte:#12365B;--texte-doux:#56687A;--carte:#FFFFFF;--bordure:#D5E6F1;--fond:#EFF8FD;}
   *{box-sizing:border-box;}
-  body{margin:0;background:var(--fond);color:var(--texte);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;}
+  body{margin:0;background:var(--fond);color:var(--texte);font-family:'Inter','Segoe UI',Roboto,Arial,sans-serif;line-height:1.6;}
   .wrap{max-width:720px;margin:0 auto;padding:0 16px 70px;}
   header{background:var(--marine);color:#fff;padding:40px 16px 28px;}
   header .inner{max-width:720px;margin:0 auto;}
@@ -45,7 +50,7 @@
     box-shadow:0 2px 10px rgba(15,31,77,.08);}
   .ecran img{display:block;width:100%;height:auto;}
   .zone{position:absolute;border:3px solid var(--orange);border-radius:8px;box-shadow:0 0 0 2000px rgba(15,31,77,.10);}
-  .note{background:#FFF6EC;border:1px solid #F7D3AE;border-radius:10px;padding:10px 14px;font-size:.92rem;}
+  .note{background:#F0F6FB;border:1px solid #F7D3AE;border-radius:10px;padding:10px 14px;font-size:.92rem;}
   @media(max-width:600px){.etapes{grid-template-columns:1fr;}}
   @media print{.tuto{break-inside:avoid;border:none;padding:0;}.zone{box-shadow:none;}}
 
@@ -56,6 +61,9 @@
   .chiffres b{display:block;font-size:1.35rem;color:var(--marine);}
   .chiffres span{font-size:.85rem;color:var(--texte-doux);}
   @media(max-width:600px){.chiffres{grid-template-columns:1fr;}}
+
+  header{background:linear-gradient(160deg,#BFE3F7,#E6F4FC);color:#12365B;}header p{color:#3F5B75;}
+  h2{color:#12365B;}a{color:#0271AC;}
 </style>
 </head>
 <body>
@@ -82,13 +90,13 @@
   <ol class="etapes">
       <li class="etape"><span class="num">1</span><b>Ouvrir « Identifiant et mot de passe »</b>
         <p>Touchez « Réglages » en bas de l’écran. Dans la rubrique « Données », touchez « Identifiant et mot de passe ».</p>
-        <div class="ecran"><img src="img/compte-1.png" alt="Ouvrir « Identifiant et mot de passe »" loading="lazy" width="585" height="1266"><span class="zone" style="left:4.1%;top:44.8%;width:91.8%;height:10.1%"></span></div></li>
+        <div class="ecran"><img src="img/compte-1.png?v=2612" alt="Ouvrir « Identifiant et mot de passe »" loading="lazy" width="585" height="1266"><span class="zone" style="left:4.1%;top:44.8%;width:91.8%;height:9.8%"></span></div></li>
       <li class="etape"><span class="num">2</span><b>Votre identifiant</b>
         <p>En haut s’affiche votre identifiant, sous la forme CI-XXXX-XXXX. Il est créé automatiquement pour votre compte. Le petit bouton à droite le copie.</p>
-        <div class="ecran"><img src="img/compte-2.png" alt="Votre identifiant" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:14.1%;width:71.3%;height:3.1%"></span></div></li>
+        <div class="ecran"><img src="img/compte-2.png?v=2612" alt="Votre identifiant" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:14.0%;width:71.3%;height:3.1%"></span></div></li>
       <li class="etape"><span class="num">3</span><b>Choisir le mot de passe</b>
         <p>Tapez un mot de passe d’au moins 8 caractères, retapez-le dans la case du dessous, puis touchez « Enregistrer ». « Afficher » permet de vérifier ce que vous avez tapé.</p>
-        <div class="ecran"><img src="img/compte-3.png" alt="Choisir le mot de passe" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:69.2%;width:83.6%;height:6.2%"></span></div></li>
+        <div class="ecran"><img src="img/compte-3.png?v=2612" alt="Choisir le mot de passe" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:69.2%;width:83.6%;height:6.2%"></span></div></li>
   </ol>
 </section>
 <section class="tuto" id="identifiant">
@@ -97,13 +105,13 @@
   <ol class="etapes">
       <li class="etape"><span class="num">1</span><b>« Choisir mon identifiant »</b>
         <p>Une fois le mot de passe enregistré, touchez « Choisir mon identifiant », sous votre identifiant.</p>
-        <div class="ecran"><img src="img/compte-4.png" alt="« Choisir mon identifiant »" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:18.5%;width:58.6%;height:5.7%"></span></div></li>
+        <div class="ecran"><img src="img/compte-4.png?v=2612" alt="« Choisir mon identifiant »" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:18.4%;width:58.6%;height:5.7%"></span></div></li>
       <li class="etape"><span class="num">2</span><b>Taper le nouvel identifiant</b>
         <p>6 à 30 caractères : lettres sans accent, chiffres, point ou tiret, sans espace. Il doit être libre (personne d’autre ne l’utilise). Tapez aussi votre mot de passe, puis touchez « Enregistrer ».</p>
-        <div class="ecran"><img src="img/compte-5.png" alt="Taper le nouvel identifiant" loading="lazy" width="585" height="1266"><span class="zone" style="left:51.4%;top:67.5%;width:32.1%;height:6.5%"></span></div></li>
+        <div class="ecran"><img src="img/compte-5.png?v=2612" alt="Taper le nouvel identifiant" loading="lazy" width="585" height="1266"><span class="zone" style="left:51.4%;top:67.2%;width:32.1%;height:6.5%"></span></div></li>
       <li class="etape"><span class="num">3</span><b>C’est fait</b>
         <p>Votre nouvel identifiant s’affiche. L’ancien identifiant CI-… marche toujours : vous pouvez utiliser l’un ou l’autre.</p>
-        <div class="ecran"><img src="img/compte-6.png" alt="C’est fait" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:18.5%;width:83.6%;height:4.3%"></span></div></li>
+        <div class="ecran"><img src="img/compte-6.png?v=2612" alt="C’est fait" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:18.4%;width:83.6%;height:4.0%"></span></div></li>
   </ol>
 </section>
 <section class="tuto" id="verrouiller">
@@ -112,7 +120,7 @@
   <ol class="etapes">
       <li class="etape"><span class="num">1</span><b>Activer le verrouillage</b>
         <p>En bas de l’écran, activez « Verrouiller l’application ». À chaque ouverture, l’application demandera votre empreinte (ou le code du téléphone). Choisissez aussi quand verrouiller au retour : immédiatement, après 1, 5 ou 15 minutes. Si l’empreinte ne marche pas, votre mot de passe débloque l’application.</p>
-        <div class="ecran"><img src="img/compte-7.png" alt="Activer le verrouillage" loading="lazy" width="585" height="1266"><span class="zone" style="left:76.4%;top:65.2%;width:15.4%;height:5.7%"></span></div></li>
+        <div class="ecran"><img src="img/compte-7.png?v=2612" alt="Activer le verrouillage" loading="lazy" width="585" height="1266"><span class="zone" style="left:76.4%;top:65.3%;width:15.4%;height:5.7%"></span></div></li>
   </ol>
 </section>
 <section class="tuto" id="nouveau-telephone">
@@ -121,10 +129,10 @@
   <ol class="etapes">
       <li class="etape"><span class="num">1</span><b>« J’ai déjà un compte »</b>
         <p>Installez l’application depuis cahier-de-l-instituteur.com. Sur l’écran « Mon profil » du premier lancement, ne remplissez rien : touchez « J’ai déjà un compte ».</p>
-        <div class="ecran"><img src="img/compte-8.png" alt="« J’ai déjà un compte »" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.9%;top:30.6%;width:84.1%;height:6.0%"></span></div></li>
+        <div class="ecran"><img src="img/compte-8.png?v=2612" alt="« J’ai déjà un compte »" loading="lazy" width="585" height="1266"><span class="zone" style="left:7.9%;top:30.6%;width:84.1%;height:6.0%"></span></div></li>
       <li class="etape"><span class="num">2</span><b>Se connecter</b>
         <p>Tapez votre identifiant (aya.koffi ou CI-XXXX-XXXX) et votre mot de passe, puis touchez « Se connecter ». Vos classes se chargent.</p>
-        <div class="ecran"><img src="img/compte-9.png" alt="Se connecter" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:36.7%;width:83.6%;height:6.2%"></span></div></li>
+        <div class="ecran"><img src="img/compte-9.png?v=2612" alt="Se connecter" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:35.9%;width:83.6%;height:6.2%"></span></div></li>
   </ol>
 </section>
 <section class="tuto faq" id="questions">

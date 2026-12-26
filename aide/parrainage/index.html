@@ -6,9 +6,14 @@
 <title>Le parrainage en images — Cahier de l'instituteur</title>
 <meta name="description" content="Devenez parrain du Cahier de l’instituteur : 1 000 F CFA pour chaque collègue qui s’abonne avec votre code, retrait sur Wave. Tutoriel en images.">
 <style>
-  :root{--marine:#0F1F4D;--orange:#ef7f1a;--vert:#176B63;--texte:#1F2A44;--texte-doux:#5A6478;--carte:#FFFFFF;--bordure:#E3E8EF;--fond:#F5F7FA;}
+@font-face{font-family:'Inter';src:url('../../fonts/Inter-Regular.woff') format('woff');font-weight:400;font-display:swap;}
+@font-face{font-family:'Inter';src:url('../../fonts/Inter-Medium.woff') format('woff');font-weight:500;font-display:swap;}
+@font-face{font-family:'Inter';src:url('../../fonts/Inter-SemiBold.woff') format('woff');font-weight:600;font-display:swap;}
+@font-face{font-family:'Inter';src:url('../../fonts/Inter-Bold.woff') format('woff');font-weight:700 900;font-display:swap;}
+
+  :root{--marine:#12365B;--orange:#D99A38;--vert:#0271AC;--texte:#12365B;--texte-doux:#56687A;--carte:#FFFFFF;--bordure:#D5E6F1;--fond:#EFF8FD;}
   *{box-sizing:border-box;}
-  body{margin:0;background:var(--fond);color:var(--texte);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;}
+  body{margin:0;background:var(--fond);color:var(--texte);font-family:'Inter','Segoe UI',Roboto,Arial,sans-serif;line-height:1.6;}
   .wrap{max-width:720px;margin:0 auto;padding:0 16px 70px;}
   header{background:var(--marine);color:#fff;padding:40px 16px 28px;}
   header .inner{max-width:720px;margin:0 auto;}
@@ -45,7 +50,7 @@
     box-shadow:0 2px 10px rgba(15,31,77,.08);}
   .ecran img{display:block;width:100%;height:auto;}
   .zone{position:absolute;border:3px solid var(--orange);border-radius:8px;box-shadow:0 0 0 2000px rgba(15,31,77,.10);}
-  .note{background:#FFF6EC;border:1px solid #F7D3AE;border-radius:10px;padding:10px 14px;font-size:.92rem;}
+  .note{background:#F0F6FB;border:1px solid #F7D3AE;border-radius:10px;padding:10px 14px;font-size:.92rem;}
   @media(max-width:600px){.etapes{grid-template-columns:1fr;}}
   @media print{.tuto{break-inside:avoid;border:none;padding:0;}.zone{box-shadow:none;}}
 
@@ -56,6 +61,9 @@
   .chiffres b{display:block;font-size:1.35rem;color:var(--marine);}
   .chiffres span{font-size:.85rem;color:var(--texte-doux);}
   @media(max-width:600px){.chiffres{grid-template-columns:1fr;}}
+
+  header{background:linear-gradient(160deg,#BFE3F7,#E6F4FC);color:#12365B;}header p{color:#3F5B75;}
+  h2{color:#12365B;}a{color:#0271AC;}
 </style>
 </head>
 <body>
@@ -82,13 +90,13 @@
   <ol class="etapes">
       <li class="etape"><span class="num">1</span><b>Ouvrir le parrainage</b>
         <p>Touchez « Réglages » en bas de l’écran. Dans la rubrique « Abonnement et parrainage », touchez « Parrainage &amp; Récompenses ».</p>
-        <div class="ecran"><img src="img/parrain-1.png" alt="Ouvrir le parrainage" loading="lazy" width="585" height="1266"><span class="zone" style="left:4.1%;top:44.8%;width:91.8%;height:10.1%"></span></div></li>
+        <div class="ecran"><img src="img/parrain-1.png?v=2612" alt="Ouvrir le parrainage" loading="lazy" width="585" height="1266"><span class="zone" style="left:4.1%;top:44.8%;width:91.8%;height:9.8%"></span></div></li>
       <li class="etape"><span class="num">2</span><b>Lire comment ça marche</b>
         <p>En haut de l’écran : vous partagez votre code, votre collègue s’abonne en l’indiquant, et vous recevez 1 000 F CFA.</p>
-        <div class="ecran"><img src="img/parrain-2.png" alt="Lire comment ça marche" loading="lazy" width="585" height="1266"></div></li>
+        <div class="ecran"><img src="img/parrain-2.png?v=2612" alt="Lire comment ça marche" loading="lazy" width="585" height="1266"></div></li>
       <li class="etape"><span class="num">3</span><b>S’inscrire</b>
         <p>Vérifiez votre nom et prénoms et votre numéro Wave (vos gains y seront versés), puis touchez « Devenir parrain ». Votre code s’affiche aussitôt.</p>
-        <div class="ecran"><img src="img/parrain-3.png" alt="S’inscrire" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:54.4%;width:83.6%;height:6.2%"></span></div></li>
+        <div class="ecran"><img src="img/parrain-3.png?v=2612" alt="S’inscrire" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:54.0%;width:83.6%;height:6.2%"></span></div></li>
   </ol>
 </section>
 <section class="tuto" id="partager">
@@ -97,10 +105,10 @@
   <ol class="etapes">
       <li class="etape"><span class="num">1</span><b>Votre code personnel</b>
         <p>Votre code (8 caractères, par exemple K7MA-2QXP) est en haut de l’écran. Le petit bouton à droite le copie.</p>
-        <div class="ecran"><img src="img/parrain-4.png" alt="Votre code personnel" loading="lazy" width="585" height="1266"><span class="zone" style="left:16.5%;top:26.9%;width:57.3%;height:4.5%"></span></div></li>
+        <div class="ecran"><img src="img/parrain-4.png?v=2612" alt="Votre code personnel" loading="lazy" width="585" height="1266"><span class="zone" style="left:16.5%;top:26.9%;width:57.3%;height:4.5%"></span></div></li>
       <li class="etape"><span class="num">2</span><b>L’envoyer</b>
         <p>« Partager via WhatsApp » prépare un message avec votre code et votre lien d’invitation. « Autres applications » pour SMS, Facebook, e-mail… « Copier le lien d’invitation » pour le coller où vous voulez.</p>
-        <div class="ecran"><img src="img/parrain-5.png" alt="L’envoyer" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:39.8%;width:83.6%;height:5.7%"></span></div></li>
+        <div class="ecran"><img src="img/parrain-5.png?v=2612" alt="L’envoyer" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:39.6%;width:83.6%;height:5.7%"></span></div></li>
   </ol>
 </section>
 <section class="tuto" id="collegue">
@@ -109,7 +117,7 @@
   <ol class="etapes">
       <li class="etape"><span class="num">1</span><b>Le code dans « Je veux m’abonner »</b>
         <p>S’il a installé l’application avec votre lien, le code lui est proposé tout seul dans « Code de parrainage ». Sinon, il le tape ou le colle (bouton à droite du champ). « Code valable » confirme qu’il est bon ; il envoie ensuite sa demande et paie normalement.</p>
-        <div class="ecran"><img src="img/parrain-8.png" alt="Le code dans « Je veux m’abonner »" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:37.8%;width:83.6%;height:8.3%"></span></div></li>
+        <div class="ecran"><img src="img/parrain-8.png?v=2612" alt="Le code dans « Je veux m’abonner »" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:35.4%;width:83.6%;height:10.4%"></span></div></li>
   </ol>
 </section>
 <section class="tuto" id="gains">
@@ -118,10 +126,10 @@
   <ol class="etapes">
       <li class="etape"><span class="num">1</span><b>Vos gains</b>
         <p>« Filleul(s) » : collègues abonnés avec votre code. « En attente » : gains des 48 dernières heures. « Disponibles » : ce que vous pouvez retirer. « Déjà retirés » : ce qui vous a été versé. Touchez « Demander un retrait ».</p>
-        <div class="ecran"><img src="img/parrain-6.png" alt="Vos gains" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:71.9%;width:83.6%;height:6.2%"></span></div></li>
+        <div class="ecran"><img src="img/parrain-6.png?v=2612" alt="Vos gains" loading="lazy" width="585" height="1266"><span class="zone" style="left:8.2%;top:71.7%;width:83.6%;height:6.2%"></span></div></li>
       <li class="etape"><span class="num">2</span><b>Demander un retrait</b>
         <p>Indiquez le montant (2 000 F CFA au minimum) et touchez « Envoyer la demande ». Le service client vérifie puis fait le transfert sur votre numéro Wave ; les frais Wave sont à sa charge.</p>
-        <div class="ecran"><img src="img/parrain-7.png" alt="Demander un retrait" loading="lazy" width="585" height="1266"><span class="zone" style="left:4.6%;top:91.0%;width:90.8%;height:6.2%"></span></div></li>
+        <div class="ecran"><img src="img/parrain-7.png?v=2612" alt="Demander un retrait" loading="lazy" width="585" height="1266"><span class="zone" style="left:4.6%;top:91.0%;width:90.8%;height:6.2%"></span></div></li>
   </ol>
 </section>
 <section class="tuto faq" id="questions">

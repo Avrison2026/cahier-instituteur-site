@@ -1,5 +1,7 @@
 Polices de l'application « Le Cahier de l'instituteur », servies par le site lui-même (aucune requête vers un
 service tiers) :
+- Inter (The Inter Project Authors, https://github.com/rsms/inter) : SIL Open Font License 1.1 — https://openfontlicense.org
+  (fichiers réduits aux caractères utiles et convertis au format WOFF)
 - Lora (Cyreal) : SIL Open Font License 1.1 — https://openfontlicense.org
 - Nunito Sans (Vernon Adams, Jacques Le Bailly, Manvel Shmavonyan, Alexei Vanyashin) : SIL Open Font License 1.1
-Fichiers identiques à ceux embarqués dans l'application (assets/fonts).
+Lora et Nunito Sans : fichiers identiques à ceux embarqués dans l'application (assets/fonts).

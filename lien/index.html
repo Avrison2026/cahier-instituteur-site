@@ -13,8 +13,13 @@
   Aucune adresse n'est lue dans la page elle-même (pas de redirection ouverte).
 -->
 <style>
-  :root{--marine:#0F1F4D;--orange:#ef7f1a;--texte:#1F2A44;--texte-doux:#5A6478;--fond:#F5F7FA;}
-  body{margin:0;background:var(--fond);color:var(--texte);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;}
+@font-face{font-family:'Inter';src:url('../fonts/Inter-Regular.woff') format('woff');font-weight:400;font-display:swap;}
+@font-face{font-family:'Inter';src:url('../fonts/Inter-Medium.woff') format('woff');font-weight:500;font-display:swap;}
+@font-face{font-family:'Inter';src:url('../fonts/Inter-SemiBold.woff') format('woff');font-weight:600;font-display:swap;}
+@font-face{font-family:'Inter';src:url('../fonts/Inter-Bold.woff') format('woff');font-weight:700 900;font-display:swap;}
+
+  :root{--marine:#12365B;--orange:#D99A38;--texte:#12365B;--texte-doux:#56687A;--fond:#EFF8FD;}
+  body{margin:0;background:var(--fond);color:var(--texte);font-family:'Inter','Segoe UI',Roboto,Arial,sans-serif;line-height:1.6;}
   main{max-width:520px;margin:0 auto;padding:60px 20px;text-align:center;}
   h1{font-size:1.3rem;color:var(--marine);margin:0 0 12px;}
   p{color:var(--texte-doux);}

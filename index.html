@@ -3,43 +3,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Le Cahier de l'instituteur — Le compagnon des enseignants du primaire</title>
-<meta name="description" content="Préparez vos fiches de leçon en quelques minutes, du CP1 au CM2, selon les programmes officiels de Côte d'Ivoire. Application Android gratuite à l'essai : 10 fiches gratuites pendant 20 jours.">
+<title>Le Cahier de l'instituteur — Le compagnon des enseignants de la maternelle et du primaire</title>
+<meta name="description" content="Préparez vos fiches de leçon en quelques minutes, de la maternelle au CM2, selon les programmes officiels de Côte d'Ivoire. Application Android gratuite à l'essai : 10 fiches gratuites pendant 20 jours.">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Le Cahier de l'instituteur">
-<meta property="og:description" content="Vos fiches de leçon prêtes en quelques minutes, du CP1 au CM2. 10 fiches gratuites pour essayer, pendant 20 jours.">
+<meta property="og:description" content="Vos fiches de leçon prêtes en quelques minutes, de la maternelle au CM2. 10 fiches gratuites pour essayer, pendant 20 jours.">
 <meta property="og:url" content="https://avrison2026.github.io/cahier-instituteur-site/">
-<meta property="og:image" content="https://avrison2026.github.io/cahier-instituteur-site/images/apercu-partage.jpg">
+<meta property="og:image" content="https://avrison2026.github.io/cahier-instituteur-site/images/apercu-partage-bleu.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Le Cahier de l'instituteur : vos fiches de leçon prêtes en quelques minutes, du CP1 au CM2">
+<meta property="og:image:alt" content="Le Cahier de l'instituteur : vos fiches de leçon prêtes en quelques minutes, de la maternelle au CM2">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#064E3B">
+<meta name="theme-color" content="#BFE3F7">
 
-<link rel="icon" href="images/logo-officiel-192.png" type="image/png">
-<link rel="apple-touch-icon" href="images/logo-officiel-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="icon" href="images/logo-officiel-192.png?v=2612" type="image/png">
+<link rel="apple-touch-icon" href="images/logo-officiel-180.png?v=2612">
+<link rel="preload" href="fonts/Inter-Regular.woff" as="font" type="font/woff" crossorigin>
 <style>
+@font-face{font-family:'Inter';src:url('fonts/Inter-Regular.woff') format('woff');font-weight:400;font-display:swap;}
+@font-face{font-family:'Inter';src:url('fonts/Inter-Medium.woff') format('woff');font-weight:500;font-display:swap;}
+@font-face{font-family:'Inter';src:url('fonts/Inter-SemiBold.woff') format('woff');font-weight:600;font-display:swap;}
+@font-face{font-family:'Inter';src:url('fonts/Inter-Bold.woff') format('woff');font-weight:700 900;font-display:swap;}
+
   :root {
-    --encre: #064E3B; /* vert emeraude profond (couleurs de l'application) */
-    --encre-2: #047857;
+    --encre: #06324E; /* vert emeraude profond (couleurs de l'application) */
+    --encre-2: #044C78;
     --texte: #24252A; /* anthracite de l'application */
     --texte-doux: #5B6170;
-    --fond: #FAF9F6; /* ivoire de l'application */
+    --fond: #F6F8FA; /* ivoire de l'application */
     --papier: #FFFFFF;
     --orange: #EA580C; /* orange de l'application */
     --orange-texte: #9A3412;
-    --vert-wa: #1AA856;
+    --vert-wa: #1A72A8;
     --ligne: #E7E3DA;
     --marge: #E26A6A;
     --bordure: #ECE8DF;
-    --titre: 'Bricolage Grotesque', 'Segoe UI', Roboto, sans-serif;
-    --corps: 'Atkinson Hyperlegible', 'Segoe UI', Roboto, Arial, sans-serif;
-    --ombre-douce: 0 10px 25px -5px rgba(6, 78, 59, 0.08);
-    --ombre-forte: 0 25px 50px -12px rgba(6, 78, 59, 0.25);
+    --titre: 'Inter', 'Segoe UI', Roboto, sans-serif;
+    --corps: 'Inter', 'Segoe UI', Roboto, Arial, sans-serif;
+    --ombre-douce: 0 10px 25px -5px rgba(18,54,91,0.08);
+    --ombre-forte: 0 25px 50px -12px rgba(18,54,91,0.25);
   }
 
   *, *::before, *::after { box-sizing: border-box; }
@@ -85,7 +88,7 @@
   .barre .mini-btn {
     background: var(--encre); color: #fff; font-weight: 700;
     padding: 10px 18px; border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(6, 78, 59, 0.15);
+    box-shadow: 0 4px 12px rgba(18,54,91,0.15);
   }
   .barre .mini-btn:hover { color: #fff; background: var(--encre-2); transform: translateY(-1px); }
   @media (max-width: 768px) { .barre nav a:not(.mini-btn) { display: none; } }
@@ -108,7 +111,7 @@
   @media (max-width: 900px) { .hero .wrap { grid-template-columns: 1fr; gap: 56px; } }
 
   .hero h1 { font-size: clamp(36px, 5.5vw, 60px); font-weight: 800; max-width: 14ch; line-height: 1.1; }
-  .hero .accroche { font-size: 20px; color: #CFEDE2; max-width: 44ch; margin: 20px 0 28px; line-height: 1.5; font-weight: 400; }
+  .hero .accroche { font-size: 20px; color: #CFE2ED; max-width: 44ch; margin: 20px 0 28px; line-height: 1.5; font-weight: 400; }
 
   .niveaux { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 32px; padding: 0; list-style: none; }
   .niveaux li { font-weight: 700; font-size: 14px; padding: 6px 14px; border-radius: 999px; color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.1); }
@@ -125,13 +128,13 @@
   .btn-principal:hover { background: #F26B1F; transform: translateY(-2px); box-shadow: 0 12px 28px rgba(234, 88, 12, 0.4); }
   .btn-secondaire { background: rgba(255,255,255,0.08); color: #fff; border: 1px solid rgba(255,255,255,0.15); backdrop-filter: blur(8px); }
   .btn-secondaire:hover { background: rgba(255,255,255,0.15); transform: translateY(-2px); }
-  .btn-wa { background: var(--vert-wa); color: #fff; box-shadow: 0 8px 20px rgba(26, 168, 86, 0.25); }
-  .btn-wa:hover { background: #1DBF62; transform: translateY(-2px); }
+  .btn-wa { background: var(--vert-wa); color: #fff; box-shadow: 0 8px 20px rgba(18,54,91,0.25); }
+  .btn-wa:hover { background: #1D81BF; transform: translateY(-2px); }
 
   .infos-apk {
     display: flex; flex-wrap: wrap; gap: 6px 20px;
     margin: 20px 0 0; padding: 0; list-style: none;
-    font-size: 14px; color: #A6D9C6; font-weight: 500;
+    font-size: 14px; color: #A6C5D9; font-weight: 500;
   }
   .infos-apk li { display: inline-flex; align-items: center; gap: 6px; }
   .infos-apk:empty { display: none; }
@@ -171,8 +174,8 @@
   .fiche th, .fiche td { border-bottom: 1px solid #ECE8DF; border-right: 1px solid #ECE8DF; padding: 6px 8px; vertical-align: top; text-align: left; }
   .fiche th:last-child, .fiche td:last-child { border-right: none; }
   .fiche tbody tr:last-child td { border-bottom: none; }
-  .fiche th { background: #F3F1EC; color: var(--encre); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
-  .fiche .bande td { background: #FFF7ED; font-weight: 700; color: var(--orange-texte); }
+  .fiche th { background: #ECF0F3; color: var(--encre); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
+  .fiche .bande td { background: #F1F7FB; font-weight: 700; color: var(--orange-texte); }
   .trait { display: block; height: 6px; border-radius: 3px; background: #D6D2C8; margin: 6px 0; }
   .trait.c { width: 65%; } .trait.m { width: 80%; }
 
@@ -247,7 +250,7 @@
   @media (max-width: 820px) { .activation { grid-template-columns: 1fr; } }
   .formule { border-radius: 20px; padding: 40px 32px; display: flex; flex-direction: column; }
   .formule.essai-gratuit { background: var(--papier); border: 1px solid var(--bordure); box-shadow: var(--ombre-douce); }
-  .formule.niveau { background: var(--encre); color: #CFEDE2; box-shadow: var(--ombre-forte); }
+  .formule.niveau { background: var(--encre); color: #CFE2ED; box-shadow: var(--ombre-forte); }
   .formule h3 { font-size: 26px; margin-bottom: 12px; }
   .formule.essai-gratuit h3 { color: var(--encre); }
   .formule.niveau h3 { color: #fff; }
@@ -263,12 +266,12 @@
   .install ol li { counter-increment: i; display: flex; gap: 16px; margin-bottom: 24px; align-items: flex-start; }
   .install ol li::before {
     content: counter(i); flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%;
-    background: var(--encre); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: 16px; box-shadow: 0 4px 10px rgba(6,78,59,0.2);
+    background: var(--encre); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: 16px; box-shadow: 0 4px 10px rgba(18,54,91,0.2);
   }
   .install ol li div { padding-top: 4px; font-size: 16.5px; }
   .note {
     display: flex; gap: 16px; padding: 20px 24px; border-radius: 16px;
-    background: #FFF7ED; border: 1px solid #FFEDD5; color: var(--texte); font-size: 15.5px; line-height: 1.5;
+    background: #F1F7FB; border: 1px solid #DEECF6; color: var(--texte); font-size: 15.5px; line-height: 1.5;
   }
   .note svg { color: var(--orange-texte); flex-shrink: 0; margin-top: 2px; }
   .note p { margin: 0; }
@@ -335,7 +338,7 @@
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .piege { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
   .avis-message { margin: 12px 0 0; font-size: 15.5px; min-height: 1.4em; }
-  .avis-message.ok { color: #17713F; font-weight: 700; }
+  .avis-message.ok { color: #174E71; font-weight: 700; }
   .avis-message.erreur { color: #B3261E; font-weight: 700; }
   .commentaires { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
   @media (max-width: 720px) { .commentaires { grid-template-columns: 1fr; } }
@@ -349,7 +352,7 @@
 
 
   /* contact */
-  .contact { background: var(--encre); color: #CFEDE2; padding: 56px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+  .contact { background: var(--encre); color: #CFE2ED; padding: 56px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
   .contact .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; }
   .contact h2 { color: #fff; font-size: clamp(26px, 3.4vw, 34px); font-weight: 800; }
   .contact p { margin: 10px 0 0; max-width: 46ch; }
@@ -359,12 +362,12 @@
   @media (max-width: 560px) { .contact .actions { width: 100%; min-width: 0; } }
 
   /* pied de page */
-  footer { background: var(--encre); color: #B9DCCD; padding: 40px 0 32px; font-size: 15px; }
+  footer { background: var(--encre); color: #B9CFDC; padding: 40px 0 32px; font-size: 15px; }
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: flex-start; }
   footer .signature { max-width: 40ch; }
   footer .signature strong { color: #fff; display: block; font-family: var(--titre); font-size: 18px; margin-bottom: 4px; }
   footer nav { display: flex; flex-direction: column; gap: 8px; }
-  footer a { color: #DDF2EA; text-underline-offset: 3px; }
+  footer a { color: #DDEAF2; text-underline-offset: 3px; }
 
   /* barre de téléchargement fixe (mobile) */
   .barre-bas {
@@ -384,79 +387,79 @@
   @media (prefers-reduced-motion: reduce) { .barre-bas { transition: none; } }
 
 /* === Refonte vitrine 2026 : captures réelles, identité émeraude-ivoire === */
-:root { --encre:#07543f; --encre-2:#0b7656; --fond:#f7f6f0; --papier:#fffefa; --texte:#20352c; --texte-doux:#69776f; --bordure:#e6e9df; --orange:#ef9e39; --orange-texte:#8f4b10; --ombre-douce:0 12px 34px rgba(25,56,42,.07); --ombre-forte:0 24px 60px rgba(16,46,34,.20); }
+:root { --encre:#073654; --encre-2:#0B4D76; --fond:#F0F4F7; --papier:#FBFDFE; --texte:#202D35; --texte-doux:#697277; --bordure:#DFE5E9; --orange:#ef9e39; --orange-texte:#8f4b10; --ombre-douce:0 12px 34px rgba(18,54,91,.07); --ombre-forte:0 24px 60px rgba(18,54,91,.20); }
 body { overflow-x:hidden; background:var(--fond); }
 .wrap { max-width:1200px; padding:0 28px; }
-.barre { background:rgba(255,254,250,.93); border-bottom:1px solid rgba(7,84,63,.08); }
+.barre { background:rgba(255,254,250,.93); border-bottom:1px solid rgba(18,54,91,.08); }
 .barre .wrap { height:76px; }
 .marque { font-size:17px; letter-spacing:-.025em; }
 .marque img { height:44px; width:44px; border-radius:14px; }
 .barre nav { gap:22px; }
 .barre nav a { font-size:13.5px; font-weight:700; }
 .barre .mini-btn { background:var(--encre); border-radius:999px; padding:12px 20px; }
-.hero { padding:100px 0 100px; min-height:700px; background:#073e31; background-image: radial-gradient(circle at 72% 32%,rgba(60,165,117,.3),transparent 40%),radial-gradient(circle at 5% 85%,rgba(248,187,91,.1),transparent 35%),linear-gradient(135deg,#073e31 0%,#07543f 55%,#0c664e 100%); }
+.hero { padding:100px 0 100px; min-height:700px; background:#07293E; background-image: radial-gradient(circle at 72% 32%,rgba(18,54,91,.3),transparent 40%),radial-gradient(circle at 5% 85%,rgba(248,187,91,.1),transparent 35%),linear-gradient(135deg,#07293E 0%,#073654 55%,#0C4366 100%); }
 .hero::after { background:var(--fond); bottom:-29px; height:54px; transform:skewY(-1.2deg); }
 .hero .wrap { grid-template-columns:1fr 1.08fr; gap:38px; }
-.hero-eyebrow { display:inline-flex; align-items:center; gap:9px; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.085); padding:8px 15px; border-radius:99px; font-size:13px; letter-spacing:.04em; font-weight:700; color:#e0f1e8; margin-bottom:26px; }
+.hero-eyebrow { display:inline-flex; align-items:center; gap:9px; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.085); padding:8px 15px; border-radius:99px; font-size:13px; letter-spacing:.04em; font-weight:700; color:#E0EAF1; margin-bottom:26px; }
 .eyebrow-spark { color:#ffd18a; font-size:19px; }
 .hero h1 { font-size:clamp(42px,5.3vw,73px); max-width:12ch; line-height:1.06; letter-spacing:-.055em; }
 .hero h1 em { color:#ffcc89; font-style:normal; }
-.hero .accroche { font-size:18px; line-height:1.75; max-width:47ch; color:#cbe2d6; margin:26px 0; }
+.hero .accroche { font-size:18px; line-height:1.75; max-width:47ch; color:#CBD9E2; margin:26px 0; }
 .niveaux { gap:7px; margin-bottom:30px; }
 .compteur-telechargements { display:inline-flex; align-items:center; gap:12px; margin-top:23px; padding:13px 17px; border:1px solid rgba(255,255,255,.2); border-radius:16px; background:rgba(255,255,255,.09); color:#fff; }
 .compteur-telechargements .compteur-icone { width:40px; height:40px; display:grid; place-items:center; border-radius:12px; background:rgba(255,204,137,.17); color:#ffcc89; font-size:22px; }
 .compteur-telechargements strong { font-family:var(--titre); font-size:25px; line-height:1.1; display:block; font-variant-numeric:tabular-nums; }
-.compteur-telechargements small { color:#cbe2d6; font-size:12px; display:block; }
+.compteur-telechargements small { color:#CBD9E2; font-size:12px; display:block; }
 .compteur-telechargements[hidden] { display:none; }
 
 .niveaux li { box-shadow:none; font-size:12px; padding:5px 12px; }
 .btn { border-radius:13px; font-size:15.5px; padding:15px 23px; }
-.btn-principal { background:#f49b30; color:#172a20; box-shadow:0 12px 32px rgba(239,158,57,.2); }
-.btn-principal:hover { background:#ffb456; color:#172a20; }
+.btn-principal { background:#f49b30; color:#17232A; box-shadow:0 12px 32px rgba(239,158,57,.2); }
+.btn-principal:hover { background:#ffb456; color:#17232A; }
 .btn-secondaire { background:rgba(255,255,255,.08); }
-.infos-apk { color:#bad9cc; }
-.essai { margin-top:24px; border-radius:12px; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.13); color:#e4e9d6; }
+.infos-apk { color:#BACDD9; }
+.essai { margin-top:24px; border-radius:12px; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.13); color:#D6E2E9; }
 .showcase { height:590px; max-width:580px; padding:0; isolation:isolate; }
-.showcase-glow { position:absolute; width:480px; height:480px; border-radius:50%; background:radial-gradient(circle,#43a98044,transparent 68%); left:7%; top:5%; }
+.showcase-glow { position:absolute; width:480px; height:480px; border-radius:50%; background:radial-gradient(circle,#4382A944,transparent 68%); left:7%; top:5%; }
 .showcase-label { position:absolute; top:7px; right:16px; border-radius:30px; font-size:12px; font-weight:800; background:rgba(255,255,255,.14); padding:9px 15px; color:#fff; }
-.live-dot { display:inline-block; margin-right:6px; width:8px; height:8px; border-radius:50%; background:#9ae8bb; }
-.showcase-phone { position:absolute; border:7px solid #1b2828; background:#1b2828; border-radius:37px; overflow:hidden; box-shadow:0 30px 70px rgba(0,20,14,.42), inset 0 1px 2px #fff3; }
+.live-dot { display:inline-block; margin-right:6px; width:8px; height:8px; border-radius:50%; background:#9ACAE8; }
+.showcase-phone { position:absolute; border:7px solid #1B2328; background:#1B2328; border-radius:37px; overflow:hidden; box-shadow:0 30px 70px rgba(18,54,91,.42), inset 0 1px 2px #fff3; }
 .showcase-phone img { display:block; width:100%; height:100%; object-fit:cover; object-position:top; border-radius:29px; }
 .showcase-main { width:266px; height:550px; left:16%; top:15px; transform:rotate(-8deg); z-index:2; }
 .showcase-secondary { width:224px; height:465px; right:5%; top:75px; transform:rotate(9deg); z-index:1; opacity:.97; }
-.showcase-float { position:absolute; z-index:3; display:flex; align-items:center; gap:11px; padding:13px 16px; color:#213a2e; background:rgba(255,254,250,.97); border:1px solid #fff; border-radius:16px; box-shadow:0 20px 40px rgba(0,23,15,.2); }
+.showcase-float { position:absolute; z-index:3; display:flex; align-items:center; gap:11px; padding:13px 16px; color:#21303A; background:rgba(255,254,250,.97); border:1px solid #fff; border-radius:16px; box-shadow:0 20px 40px rgba(18,54,91,.2); }
 .showcase-float strong,.showcase-float small { display:block; white-space:nowrap; }
 .showcase-float strong { font-size:13px; line-height:1.4; }
-.showcase-float small { font-size:11px; color:#738177; }
-.float-icon { display:grid; place-items:center; background:#e0f5e9; color:#187a4f; width:34px; height:34px; border-radius:11px; font-weight:900; }
-.float-icon.orange { background:#fff2da; color:#b96813; }
+.showcase-float small { font-size:11px; color:#737C81; }
+.float-icon { display:grid; place-items:center; background:#E0EDF5; color:#18547A; width:34px; height:34px; border-radius:11px; font-weight:900; }
+.float-icon.orange { background:#E2EEF7; color:#b96813; }
 .float-one { top:125px; left:-24px; }
 .float-two { bottom:39px; right:-5px; }
 .section { padding:94px 0; }
-.section h2 { color:#154b39; letter-spacing:-.045em; max-width:23ch; font-size:clamp(32px,3.5vw,46px); }
+.section h2 { color:#15364B; letter-spacing:-.045em; max-width:23ch; font-size:clamp(32px,3.5vw,46px); }
 .section-kicker { color:#b66c1b; font-size:12px; letter-spacing:.15em; font-weight:800; margin-bottom:14px; }
-.section.blanc { background:#fffefa; }
+.section.blanc { background:#FBFDFE; }
 .chapeau { font-size:17px; max-width:62ch; }
 .etapes { gap:18px; }
-.etapes li { background:#fff; border:1px solid #e9eae4; padding:76px 22px 18px; border-radius:19px; box-shadow:0 9px 20px rgba(11,65,44,.045); }
+.etapes li { background:#fff; border:1px solid #E4E8EA; padding:76px 22px 18px; border-radius:19px; box-shadow:0 9px 20px rgba(18,54,91,.045); }
 .etapes li::before { top:20px; left:22px; color:#dda15b; font-size:40px; }
 .etapes h3 { font-size:19px; }
 .etapes p { font-size:15px; }
-.usage { border-top:0; border-left:5px solid var(--c); background:#fffefa; border-radius:19px; padding:30px; }
+.usage { border-top:0; border-left:5px solid var(--c); background:#FBFDFE; border-radius:19px; padding:30px; }
 .usage h3 { font-size:25px; }
-.disciplines li { background:#fff; border-color:#e2e7dc; }
-#captures { background:linear-gradient(180deg,#f3f7f0,#fffefa); }
+.disciplines li { background:#fff; border-color:#DCE3E7; }
+#captures { background:linear-gradient(180deg,#F0F4F7,#FBFDFE); }
 .galerie { gap:22px; padding:22px 4px 45px; margin-top:28px; }
 .galerie figure { flex-basis:218px; transition:transform .25s ease; }
 .galerie figure:hover { transform:translateY(-7px); }
-.galerie .cadre { border:7px solid #1d302b; border-radius:31px; background:#1d302b; box-shadow:0 15px 33px rgba(22,69,44,.15); }
+.galerie .cadre { border:7px solid #1D2930; border-radius:31px; background:#1D2930; box-shadow:0 15px 33px rgba(18,54,91,.15); }
 .galerie img { border-radius:24px; }
-.galerie figcaption { color:#254b38; font-size:14px; }
+.galerie figcaption { color:#253C4B; font-size:14px; }
 .formule { border-radius:22px; padding:38px; }
-.formule.niveau { background:linear-gradient(135deg,#064534,#0e7054); }
-.formule.essai-gratuit { background:#fffefa; }
-.faq details { background:rgba(255,255,255,.65); border:1px solid #e7eae1; border-radius:12px; margin-bottom:9px; padding:0 17px; }
-.contact,footer { background:#063b30; }
+.formule.niveau { background:linear-gradient(135deg,#062D45,#0E4A70); }
+.formule.essai-gratuit { background:#FBFDFE; }
+.faq details { background:rgba(255,255,255,.65); border:1px solid #E1E7EA; border-radius:12px; margin-bottom:9px; padding:0 17px; }
+.contact,footer { background:#06273B; }
 @media (max-width:1000px) { .hero .wrap { grid-template-columns:1fr; } .hero h1 { max-width:16ch; } .showcase { margin-top:10px; } }
 @media (max-width:720px) { .wrap { padding:0 20px; } .barre .wrap { height:64px; } .marque { font-size:13px; gap:7px; } .marque img { width:35px; height:35px; border-radius:10px; } .barre .mini-btn { font-size:12px; padding:10px 13px; } .hero { padding:54px 0 58px; } .hero h1 { font-size:clamp(39px,10.5vw,54px); } .hero .accroche { font-size:16px; } .showcase { height:475px; width:100%; max-width:410px; margin:20px auto 0; } .showcase-main { width:210px; height:436px; left:8%; top:8px; } .showcase-secondary { width:172px; height:354px; right:2%; top:56px; } .showcase-label { right:0; top:-12px; font-size:10px; } .showcase-float { padding:10px; gap:6px; } .showcase-float strong { font-size:11px; } .showcase-float small { font-size:9px; } .float-icon { width:27px; height:27px; } .float-one { top:105px; left:-4px; } .float-two { bottom:10px; right:-2px; } .section { padding:65px 0; } .etapes { grid-template-columns:1fr 1fr; gap:12px; } .etapes li { padding:60px 14px 12px; } .etapes li::before { top:13px; left:14px; } .etapes h3 { font-size:17px; } .etapes p { font-size:14px; } .galerie figure { flex-basis:190px; } }
 @media (max-width:390px) { .showcase-main { left:4%; width:190px; height:395px; } .showcase-secondary { right:0; width:150px; height:311px; } .showcase { height:440px; } .marque { font-size:12px; } .etapes { grid-template-columns:1fr; } }
@@ -465,60 +468,60 @@ body { overflow-x:hidden; background:var(--fond); }
 /* Réorganisation : choix des plateformes et guides séparés. */
 [hidden] { display:none !important; }
 .hero { min-height:0; padding:76px 0 78px; }
-.hero-platforms { font-size:13px; color:#b8d9ca; margin-top:15px; }
+.hero-platforms { font-size:13px; color:#B8CCD9; margin-top:15px; }
 .barre nav { gap:18px; }
 .barre nav a { font-size:13px; }
 .hero .essai { margin-top:8px; }
-.download-section { background:#f4f4ed; padding:72px 0; }
+.download-section { background:#EDF1F4; padding:72px 0; }
 .download-heading { display:grid; grid-template-columns:1.2fr 1fr; align-items:end; gap:60px; margin-bottom:32px; }
 .download-heading h2 { font-size:clamp(30px,3.6vw,44px); max-width:20ch; }
 .download-heading .chapeau { margin:0; }
 .download-grid { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
-.download-card { min-width:0; display:flex; flex-direction:column; background:#fffefa; border:1px solid #dce4d8; border-radius:24px; padding:32px; box-shadow:0 12px 30px #173b2a08; }
+.download-card { min-width:0; display:flex; flex-direction:column; background:#FBFDFE; border:1px solid #D8DFE4; border-radius:24px; padding:32px; box-shadow:0 12px 30px #172D3B08; }
 .android-card { border-top:4px solid #f49b30; }
-.pwa-card { border-top:4px solid #17735b; background:#edf5f0; }
+.pwa-card { border-top:4px solid #175073; background:#EDF2F5; }
 .download-card-top { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:24px; }
-.platform-icon { display:inline-flex; align-items:center; justify-content:center; width:52px; height:52px; border-radius:15px; background:#fff0d8; color:#95520a; flex-shrink:0; }
-.pwa-card .platform-icon,dialog .platform-icon { background:#d9eee3; color:#17664e; }
-.platform-tag { font-size:10px; letter-spacing:.09em; font-weight:700; color:#64756b; }
-.download-card h3 { font-size:27px; color:#154b39; margin-bottom:12px; }
-.download-card > p { color:#617168; font-size:16px; }
+.platform-icon { display:inline-flex; align-items:center; justify-content:center; width:52px; height:52px; border-radius:15px; background:#E1EDF6; color:#95520a; flex-shrink:0; }
+.pwa-card .platform-icon,dialog .platform-icon { background:#D9E6EE; color:#174866; }
+.platform-tag { font-size:10px; letter-spacing:.09em; font-weight:700; color:#646E75; }
+.download-card h3 { font-size:27px; color:#15364B; margin-bottom:12px; }
+.download-card > p { color:#616B71; font-size:16px; }
 .platform-benefits { padding:0; margin:6px 0 28px; list-style:none; flex:1; }
-.platform-benefits li { position:relative; padding-left:22px; margin:9px 0; font-size:15px; color:#354c40; }
-.platform-benefits li::before { content:'✓'; position:absolute; left:0; color:#167352; font-weight:700; }
+.platform-benefits li { position:relative; padding-left:22px; margin:9px 0; font-size:15px; color:#35434C; }
+.platform-benefits li::before { content:'✓'; position:absolute; left:0; color:#164F73; font-weight:700; }
 .download-card .btn { width:100%; justify-content:space-between; padding:17px 20px; }
-.btn-pwa { background:#0d6149; color:white; }
-.btn-pwa:hover { background:#084c39; transform:translateY(-2px); }
+.btn-pwa { background:#0D4161; color:white; }
+.btn-pwa:hover { background:#08324C; transform:translateY(-2px); }
 /* 29/10/2026 : invitation de parrainage */
-.invitation { background:#eef6f1; border:1px solid #bcd9cb; border-radius:18px; padding:18px 20px; margin:0 0 22px; color:#17352d; }
+.invitation { background:#EEF3F6; border:1px solid #BCCED9; border-radius:18px; padding:18px 20px; margin:0 0 22px; color:#172935; }
 .invitation p { margin:6px 0; line-height:1.5; }
 .invitation-titre { font-size:17px; }
 .invitation-titre strong { letter-spacing:1px; }
 .invitation-actions { display:flex; flex-wrap:wrap; gap:10px; margin:12px 0 4px; }
 .invitation-retour:empty { display:none; }
-.invitation-note { font-size:13px; color:#4c6158; }
-.invitation .btn-secondaire { background:#fff; color:#0d6149; border:1px solid #0d6149; backdrop-filter:none; }
-.download-card .infos-apk { font-size:12px; gap:5px 12px; color:#6b756e; margin:14px 0 0; }
-.download-card .pwa-caption { font-size:12px; margin:14px 0 0; color:#6b756e; }
-.install-link { color:#17664e; font-size:13px; font-weight:700; text-underline-offset:4px; margin-top:18px; }
+.invitation-note { font-size:13px; color:#4C5961; }
+.invitation .btn-secondaire { background:#fff; color:#0D4161; border:1px solid #0D4161; backdrop-filter:none; }
+.download-card .infos-apk { font-size:12px; gap:5px 12px; color:#6B7175; margin:14px 0 0; }
+.download-card .pwa-caption { font-size:12px; margin:14px 0 0; color:#6B7175; }
+.install-link { color:#174866; font-size:13px; font-weight:700; text-underline-offset:4px; margin-top:18px; }
 .download-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; align-items:center; gap:20px; margin-top:22px; }
-.download-bottom .compteur-telechargements { margin:0; padding:0; color:#154b39; border:0; background:none; }
-.download-bottom .compteur-telechargements small { color:#617168; }
-.download-bottom .compteur-icone { background:#e5ecde; color:#17664e; }
-.download-bottom .btn-secondaire { color:#17664e; border:1px solid #ccd8cb; padding:11px 17px; font-size:13px; }
-.guide-title { color:#154b39; font-size:24px; margin:0 0 24px; }
+.download-bottom .compteur-telechargements { margin:0; padding:0; color:#15364B; border:0; background:none; }
+.download-bottom .compteur-telechargements small { color:#616B71; }
+.download-bottom .compteur-icone { background:#DEE7EC; color:#174866; }
+.download-bottom .btn-secondaire { color:#174866; border:1px solid #CBD3D8; padding:11px 17px; font-size:13px; }
+.guide-title { color:#15364B; font-size:24px; margin:0 0 24px; }
 #guide-android,#guide-pwa { scroll-margin-top:90px; }
-.pwa-guide { display:grid; grid-template-columns:.85fr 1.15fr; gap:50px; margin-top:40px; padding:32px; background:#edf5f0; border:1px solid #d6e4da; border-radius:22px; }
-.pwa-guide p { font-size:15px; color:#5b6e62; }
-.pwa-guide h4 { font-size:17px; color:#154b39; margin:0 0 8px; }
+.pwa-guide { display:grid; grid-template-columns:.85fr 1.15fr; gap:50px; margin-top:40px; padding:32px; background:#EDF2F5; border:1px solid #D6DFE4; border-radius:22px; }
+.pwa-guide p { font-size:15px; color:#5B676E; }
+.pwa-guide h4 { font-size:17px; color:#15364B; margin:0 0 8px; }
 .pwa-guide-options { display:grid; gap:14px; }
 .pwa-guide-options p { margin:0; }
-.guide-footnote { border-top:1px solid #d6e4da; padding-top:16px; }
-dialog { max-width:440px; width:calc(100% - 40px); padding:30px; border:1px solid #d6e4da; border-radius:24px; color:#354c40; box-shadow:0 30px 100px #001e2955; }
-dialog::backdrop { background:#052c22aa; backdrop-filter:blur(5px); }
-dialog h2 { font-size:26px; margin:20px 0 15px; color:#154b39; }
+.guide-footnote { border-top:1px solid #D6DFE4; padding-top:16px; }
+dialog { max-width:440px; width:calc(100% - 40px); padding:30px; border:1px solid #D6DFE4; border-radius:24px; color:#35434C; box-shadow:0 30px 100px #00192955; }
+dialog::backdrop { background:#051D2Caa; backdrop-filter:blur(5px); }
+dialog h2 { font-size:26px; margin:20px 0 15px; color:#15364B; }
 dialog p { font-size:16px; }
-.dialog-close { position:absolute; right:16px; top:12px; border:0; background:transparent; color:#354c40; font-size:28px; cursor:pointer; padding:4px 10px; }
+.dialog-close { position:absolute; right:16px; top:12px; border:0; background:transparent; color:#35434C; font-size:28px; cursor:pointer; padding:4px 10px; }
 @media(max-width:1000px) { .barre nav a:not(.mini-btn) { display:none; } }
 @media(max-width:720px) {
  .hero { padding:44px 0 48px; } .hero .wrap { gap:24px; } .hero-actions { gap:10px; }
@@ -552,6 +555,49 @@ dialog p { font-size:16px; }
 .tutoriel span { font-size:15px; color:var(--texte-doux); line-height:1.5; }
 .tutoriel em { font-style:normal; font-weight:700; color:var(--orange-texte); margin-top:auto; padding-top:6px; }
 @media(max-width:860px) { .tutoriels { grid-template-columns:1fr; } }
+
+/* 26/12/2026 : bleu ciel et police Inter, comme l'application 2.0.12 (couleurs_app.dart). */
+:root { --encre:#12365B; --encre-2:#0271AC; --fond:#EFF8FD; --papier:#FFFFFF; --texte:#12365B; --texte-doux:#56687A; --bordure:#D5E6F1; --orange:#D99A38; --orange-texte:#8A5A12; --ombre-douce:0 10px 28px rgba(18,54,91,.07); --ombre-forte:0 24px 60px rgba(18,54,91,.16); }
+h1,h2,h3,.marque,.numero { font-weight:700; }
+.section h2,.hero h1 { letter-spacing:-.03em; font-weight:700; }
+.barre { background:rgba(255,255,255,.92); border-bottom-color:#D5E6F1; }
+.barre .mini-btn { background:#0271AC; } .barre .mini-btn:hover { background:#075985; }
+.hero { background:linear-gradient(170deg,#BFE3F7 0%,#DDF0FB 48%,#EFF8FD 100%); color:#12365B; }
+.hero::after { display:none; }
+.hero h1 { font-size:clamp(38px,4.7vw,62px); }
+.hero h1 em { color:#0271AC; }
+.hero .accroche { color:#3F5B75; }
+.hero-eyebrow { background:#fff; border-color:#CBE7F7; color:#075985; } .eyebrow-spark { color:#D99A38; }
+.niveaux li { background:#fff; color:#075985; border:1px solid #CBE7F7; font-weight:600; font-size:13px; }
+.hero-platforms { color:#56687A; }
+.essai,.hero .essai { background:#FFF6E6; border-color:#F3DDB4; color:#6B4710; } .essai svg { color:#B9791B; }
+.btn { font-weight:600; border-radius:16px; }
+.btn-principal,.btn-pwa { background:linear-gradient(100deg,#0271AC,#075985); color:#fff; box-shadow:0 10px 24px rgba(2,113,172,.22); }
+.btn-principal:hover,.btn-pwa:hover { background:#075985; color:#fff; box-shadow:0 12px 28px rgba(2,113,172,.3); }
+.hero .btn-secondaire,.download-bottom .btn-secondaire,.invitation .btn-secondaire { background:#fff; color:#0271AC; border:1px solid #9CCDE8; backdrop-filter:none; }
+.hero .btn-secondaire:hover { background:#E6F4FC; }
+.showcase-glow { background:radial-gradient(circle,#fff,transparent 68%); }
+.showcase-label { background:#fff; color:#075985; } .live-dot { background:#0271AC; }
+.showcase-phone,.galerie .cadre { border-color:#12365B; background:#12365B; } .showcase-phone { box-shadow:0 28px 60px rgba(18,54,91,.28); }
+.showcase-float { color:#12365B; box-shadow:0 14px 34px rgba(18,54,91,.16); } .showcase-float small { color:#56687A; }
+.float-icon { background:#E6F4FC; color:#0271AC; } .float-icon.orange { background:#F7EAD2; color:#8A5A12; }
+.download-section { background:#EFF8FD; } .section.blanc { background:#fff; }
+.section h2,.download-card h3,.guide-title,.pwa-guide h4,dialog h2 { color:#12365B; }
+.section-kicker { color:#0271AC; }
+.download-card,.etapes li,.usage,.formule.essai-gratuit { background:#fff; border-color:#D5E6F1; }
+.android-card,.pwa-card { border-top:4px solid #0271AC; } .pwa-card { border-top-color:#D99A38; }
+.platform-icon,.pwa-card .platform-icon,dialog .platform-icon { background:#E6F4FC; color:#0271AC; }
+.etapes li::before { color:#0271AC; opacity:.85; font-weight:700; }
+#captures { background:linear-gradient(180deg,#fff,#E6F4FC); }
+.galerie figcaption { color:#12365B; font-weight:600; }
+.formule .grand { color:#0271AC; font-weight:700; }
+.formule.niveau { background:linear-gradient(120deg,#0271AC,#075985); }
+.formule.niveau .btn-principal { background:#fff; color:#075985; box-shadow:none; }
+.contact { background:linear-gradient(120deg,#0271AC,#075985); } .contact .btn-principal { background:#fff; color:#075985; box-shadow:none; }
+footer { background:#12365B; }
+.tutoriel em { color:#0271AC; font-weight:600; } .install-link { color:#0271AC; }
+@media (max-width:720px) { .hero h1 { font-size:clamp(33px,9.4vw,46px); } .marque { font-size:14px; } }
+.hero .essai strong,.hero .essai b { color:#8A5A12; }
 </style>
 </head>
 <body>
@@ -559,7 +605,7 @@ dialog p { font-size:16px; }
 <header class="barre">
   <div class="wrap">
     <a class="marque" href="#haut">
-      <img src="images/logo-officiel-192.png" alt="">
+      <img src="images/logo-officiel-192.png?v=2612" alt="">
       Le Cahier de l'instituteur
     </a>
     <nav aria-label="Navigation principale">
@@ -581,15 +627,18 @@ dialog p { font-size:16px; }
       <div>
         <div class="hero-eyebrow"><span class="eyebrow-spark">✳</span> L’allié des instituteurs ivoiriens</div>
         <h1>Enseignez l’esprit <em>plus libre.</em></h1>
-        <p class="accroche">Préparez vos fiches de leçon, organisez votre classe et suivez vos élèves depuis une seule application, pensée pour les enseignants du primaire en Côte d’Ivoire.</p>
+        <p class="accroche">Préparez vos fiches de leçon, organisez votre classe et suivez vos élèves depuis une seule application, pensée pour les enseignants de la maternelle et du primaire en Côte d’Ivoire.</p>
 
         <ul class="niveaux" aria-label="Niveaux couverts">
-          <li style="background:#EF7F1A">CP1</li>
-          <li style="background:#D98E1F">CP2</li>
-          <li style="background:#3F9142">CE1</li>
-          <li style="background:#2F86C9">CE2</li>
-          <li style="background:#7A4FB5">CM1</li>
-          <li style="background:#D6467B">CM2</li>
+          <li>PS</li>
+          <li>MS</li>
+          <li>GS</li>
+          <li>CP1</li>
+          <li>CP2</li>
+          <li>CE1</li>
+          <li>CE2</li>
+          <li>CM1</li>
+          <li>CM2</li>
         </ul>
 
         <div class="actions hero-actions">
@@ -607,12 +656,12 @@ dialog p { font-size:16px; }
         <div class="showcase-glow" aria-hidden="true"></div>
         <div class="showcase-label"><span class="live-dot"></span> Découvrez l’application</div>
         <div class="showcase-phone showcase-main">
-          <img src="images/capture-accueil.jpg" alt="Capture réelle de l’écran d’accueil du Cahier de l’instituteur" width="709" height="1536" fetchpriority="high">
+          <img src="images/capture-accueil.jpg?v=2612" alt="Écran d’accueil du Cahier de l’instituteur" width="585" height="1266" fetchpriority="high">
         </div>
         <div class="showcase-phone showcase-secondary">
-          <img src="images/capture-preparer.jpg" alt="Capture réelle de la préparation d’une fiche" width="709" height="1536">
+          <img src="images/capture-mes-classes.jpg?v=2612" alt="Écran Mes classes" width="585" height="1266">
         </div>
-        <div class="showcase-float float-one"><span class="float-icon">✓</span><span><strong>CP1 → CM2</strong><small>Six niveaux couverts</small></span></div>
+        <div class="showcase-float float-one"><span class="float-icon">✓</span><span><strong>Petite section → CM2</strong><small>Neuf niveaux couverts</small></span></div>
         <div class="showcase-float float-two"><span class="float-icon orange">✦</span><span><strong>Vos outils réunis</strong><small>Préparer • Évaluer • Gérer</small></span></div>
       </div>
     </div>
@@ -681,7 +730,7 @@ dialog p { font-size:16px; }
       <div class="section-kicker">SIMPLE ET PRATIQUE</div><h2>De l’idée à la fiche, en quatre gestes</h2>
       <p class="chapeau">Le déroulement suit les guides pédagogiques officiels et les manuels en usage dans les écoles.</p>
       <ol class="etapes">
-        <li><h3>Choisir la classe</h3><p>Du CP1 au CM2, et l'édition du manuel que vous utilisez.</p></li>
+        <li><h3>Choisir la classe</h3><p>De la petite section au CM2. Au primaire, vous indiquez aussi l'édition de votre manuel.</p></li>
         <li><h3>Choisir la leçon</h3><p>Matière, leçon puis séance, rangées comme dans votre progression.</p></li>
         <li><h3>Relire et corriger</h3><p>La fiche s'affiche en tableau. Vous modifiez le texte de chaque case si besoin.</p></li>
         <li><h3>Imprimer ou partager</h3><p>Un document propre, avec l'en-tête rempli, prêt pour le cahier de préparation.</p></li>
@@ -698,7 +747,7 @@ dialog p { font-size:16px; }
         <article class="usage" style="--c:#D78A27">
           <div class="fonction-entete"><span class="fonction-icone"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L9 17l-4 1 1-4z"/></svg></span><span class="fonction-numero">01</span></div>
           <h3>Préparer les leçons et les évaluations</h3>
-          <ul><li><div><b>Fiches de leçon</b><span>Préparez vos fiches pour les niveaux du CP1 au CM2.</span></div></li><li><div><b>Propositions de sujets de composition</b><span>Générez des propositions pour préparer vos évaluations.</span></div></li><li><div><b>Génération d’exercices</b><span>Créez des exercices pour les apprentissages de vos élèves.</span></div></li></ul>
+          <ul><li><div><b>Fiches de leçon</b><span>Préparez vos fiches de la petite section (PS) au CM2.</span></div></li><li><div><b>Maternelle : PS, MS et GS</b><span>Fiches de séance, répartition de l’année, observation des enfants et bilan.</span></div></li><li><div><b>Propositions de sujets de composition</b><span>Du CP1 au CM2 : générez des propositions pour préparer vos évaluations.</span></div></li><li><div><b>Génération d’exercices</b><span>Créez des exercices pour les apprentissages de vos élèves.</span></div></li></ul>
         </article>
         <article class="usage" style="--c:#18836A">
           <div class="fonction-entete"><span class="fonction-icone"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18M8 15h2m4 0h2M8 18h2"/></svg></span><span class="fonction-numero">02</span></div>
@@ -733,15 +782,19 @@ dialog p { font-size:16px; }
   <section class="section blanc" id="captures">
     <div class="wrap">
       <div class="section-kicker">EN IMAGES</div><h2>Une application conçue pour votre quotidien</h2>
-      <p class="chapeau">Découvrez les véritables écrans de vos outils pédagogiques. Faites glisser les captures pour les explorer.</p>
+      <p class="chapeau">Découvrez les écrans de l’application, avec une classe d’exemple. Faites glisser les captures pour les explorer.</p>
       <div class="galerie" aria-label="Captures d’écran de l’application">
-        <figure><div class="cadre"><img src="images/capture-accueil.jpg" alt="Écran d’accueil : classe du jour, préparation et outils pédagogiques" width="709" height="1536" loading="eager" decoding="async"></div><figcaption>Accueil</figcaption></figure>
-        <figure><div class="cadre"><img src="images/capture-preparer.jpg" alt="Préparer une fiche : choix du niveau, de la discipline, de la leçon et de la séance" width="709" height="1536" loading="lazy" decoding="async"></div><figcaption>Préparer une fiche</figcaption></figure>
-        <figure><div class="cadre"><img src="images/capture-mes-classes.jpg" alt="Mes classes : élèves, registres, résultats et progression" width="709" height="1536" loading="lazy" decoding="async"></div><figcaption>Mes classes</figcaption></figure>
-        <figure><div class="cadre"><img src="images/capture-menu-navigation.jpg" alt="Menu de navigation donnant accès aux principaux outils de l’application" width="709" height="1536" loading="lazy" decoding="async"></div><figcaption>Menu de navigation</figcaption></figure>
-        <figure><div class="cadre"><img src="images/capture-resultat-fiche.jpg" alt="Résultat d’une fiche avec aperçu du document, impression, partage et export Word" width="709" height="1536" loading="lazy" decoding="async"></div><figcaption>Résultat de fiche</figcaption></figure>
-        <figure><div class="cadre"><img src="images/capture-profil-eleve.jpg" alt="Modification des informations d’un élève" width="709" height="1536" loading="lazy" decoding="async"></div><figcaption>Profil élève</figcaption></figure>
-        <figure><div class="cadre"><img src="images/capture-detail-classe.jpg" alt="Détail de la classe : documents, listes et import Excel" width="709" height="1536" loading="lazy" decoding="async"></div><figcaption>Détail de la classe</figcaption></figure>
+        <figure><div class="cadre"><img src="images/capture-accueil.jpg?v=2612" alt="Écran d’accueil : classe du jour, préparation d’une fiche et outils" width="585" height="1266" loading="lazy" decoding="async"></div><figcaption>Accueil</figcaption></figure>
+        <figure><div class="cadre"><img src="images/capture-preparer.jpg?v=2612" alt="Préparer une fiche : niveau, discipline, leçon et séance" width="585" height="1266" loading="lazy" decoding="async"></div><figcaption>Préparer une fiche</figcaption></figure>
+        <figure><div class="cadre"><img src="images/capture-resultat-fiche.jpg?v=2612" alt="Fiche validée, prête à imprimer ou à partager" width="585" height="1266" loading="lazy" decoding="async"></div><figcaption>Fiche prête</figcaption></figure>
+        <figure><div class="cadre"><img src="images/capture-maternelle.jpg?v=2612" alt="Programme de la moyenne section" width="585" height="1266" loading="lazy" decoding="async"></div><figcaption>Maternelle</figcaption></figure>
+        <figure><div class="cadre"><img src="images/capture-mes-classes.jpg?v=2612" alt="Mes classes : classe active, prochain cours et outils du quotidien" width="585" height="1266" loading="lazy" decoding="async"></div><figcaption>Mes classes</figcaption></figure>
+        <figure><div class="cadre"><img src="images/capture-emploi-du-temps.jpg?v=2612" alt="Emploi du temps avec la leçon de chaque cours" width="585" height="1266" loading="lazy" decoding="async"></div><figcaption>Emploi du temps</figcaption></figure>
+        <figure><div class="cadre"><img src="images/capture-appel.jpg?v=2612" alt="Registre d’appel du jour" width="585" height="1266" loading="lazy" decoding="async"></div><figcaption>Registre d’appel</figcaption></figure>
+        <figure><div class="cadre"><img src="images/capture-notes.jpg?v=2612" alt="Saisie des notes d’une composition" width="585" height="1266" loading="lazy" decoding="async"></div><figcaption>Saisie des notes</figcaption></figure>
+        <figure><div class="cadre"><img src="images/capture-resultats.jpg?v=2612" alt="Résultats d’une composition : moyennes et rangs" width="585" height="1266" loading="lazy" decoding="async"></div><figcaption>Résultats</figcaption></figure>
+        <figure><div class="cadre"><img src="images/capture-statistiques.jpg?v=2612" alt="Statistiques de la classe" width="585" height="1266" loading="lazy" decoding="async"></div><figcaption>Statistiques</figcaption></figure>
+        <figure><div class="cadre"><img src="images/capture-pnapas.jpg?v=2612" alt="Plan de la semaine et outils de remédiation PNAPAS" width="585" height="1266" loading="lazy" decoding="async"></div><figcaption>Remédiation PNAPAS</figcaption></figure>
       </div>
     </div>
   </section>
@@ -758,7 +811,7 @@ dialog p { font-size:16px; }
         </div>
         <div class="formule niveau">
           <h3>Abonnement par niveau</h3>
-          <p>Un abonnement ouvre un niveau (par exemple CM2) jusqu'au 30 juin de l'année scolaire. Pour vous abonner :</p>
+          <p>Un abonnement ouvre un niveau (de la petite section au CM2) jusqu'au 30 juin de l'année scolaire. Pour vous abonner :</p>
           <ol>
             <li>Dans l'application, ouvrez Réglages, puis « Je veux m'abonner ».</li>
             <li>Choisissez la formule et le niveau, puis envoyez votre demande.</li>
@@ -813,6 +866,7 @@ dialog p { font-size:16px; }
         <details><summary>Faut-il une connexion internet ?</summary><div class="reponse">Oui pour préparer une fiche : l'application la rédige en ligne, une connexion mobile ordinaire suffit. Le dictionnaire et le conjugueur fonctionnent sans internet.</div></details>
         <details><summary>Les fiches respectent-elles les programmes officiels ?</summary><div class="reponse">Oui. Elles sont construites à partir des guides pédagogiques et des manuels utilisés en Côte d'Ivoire, avec le déroulement attendu à chaque niveau.</div></details>
         <details><summary>Puis-je modifier une fiche ?</summary><div class="reponse">Oui. Avant l'impression, la fiche s'affiche en tableau et vous pouvez changer le texte de chaque case pour l'adapter à votre classe.</div></details>
+        <details><summary>L'application couvre-t-elle la maternelle ?</summary><div class="reponse">Oui : petite, moyenne et grande section (PS, MS, GS). Vous y trouvez le programme, les fiches de séance, la répartition de l'année, l'observation des enfants et le bilan. <a href="aide/maternelle/">Voir le tutoriel</a></div></details>
         <details><summary>J'enseigne dans une classe à double niveau</summary><div class="reponse">Abonnez-vous aux deux niveaux : chaque abonnement ouvre un niveau.</div></details>
         <details><summary>Comment obtenir les mises à jour ?</summary><div class="reponse">Quand une nouvelle version sort, l'application vous prévient. Il suffit de retélécharger l'APK depuis cette page et de l'installer par-dessus : vos fiches et vos classes sont conservées.</div></details>
         <details><summary>Que deviennent mes données ?</summary><div class="reponse">Elles servent uniquement au fonctionnement de l'application. Le détail figure dans la <a href="confidentialite.html">politique de confidentialité</a>.</div></details>
@@ -957,7 +1011,7 @@ dialog p { font-size:16px; }
   <div class="wrap">
     <div class="signature">
       <strong>Le Cahier de l'instituteur</strong>
-      Conçu par un instituteur ivoirien, pour ses collègues du primaire.
+      Conçu par un instituteur ivoirien, pour ses collègues de la maternelle et du primaire.
     </div>
     <nav aria-label="Liens utiles">
       <a href="mailto:contact@cahier-de-l-instituteur.com">Assistance : contact@cahier-de-l-instituteur.com</a>
@@ -969,7 +1023,7 @@ dialog p { font-size:16px; }
 </footer>
 
 <div class="barre-bas" id="barre-bas" aria-hidden="true">
-  <img src="images/logo-officiel-192.png" alt="">
+  <img src="images/logo-officiel-192.png?v=2612" alt="">
   <div class="t"><b>Le Cahier de l'instituteur</b><span>APK Android ou PWA</span></div>
   <a class="btn btn-principal" tabindex="-1" href="#telecharger">Choisir ma version</a>
 </div>
@@ -1043,7 +1097,9 @@ dialog p { font-size:16px; }
       }
       if (derniere.published_at) {
         const d = document.getElementById('info-date');
-        d.textContent = `Mise à jour le ${dateFr(derniere.published_at)}`;
+        // Un APK republié sous le même numéro garde la date de la release : on lit la date du fichier.
+        const dates = (derniere.assets || []).filter(a => /\.apk$/i.test(a.name || '')).map(a => a.updated_at).filter(Boolean).sort();
+        d.textContent = `Mise à jour le ${dateFr(dates.pop() || derniere.published_at)}`;
         d.hidden = false;
       }
 
@@ -1083,7 +1139,7 @@ dialog p { font-size:16px; }
   // Envoyer la page à un collègue : partage natif du téléphone, sinon WhatsApp.
   document.getElementById('btn-partager').addEventListener('click', async () => {
     const url = location.href.split('#')[0];
-    const texte = "Le Cahier de l'instituteur : nos fiches de leçon prêtes en quelques minutes, du CP1 au CM2. 10 fiches gratuites pour essayer, pendant 20 jours.";
+    const texte = "Le Cahier de l'instituteur : nos fiches de leçon prêtes en quelques minutes, de la maternelle au CM2. 10 fiches gratuites pour essayer, pendant 20 jours.";
     if (navigator.share) {
       try { await navigator.share({ title: "Le Cahier de l'instituteur", text: texte, url }); } catch (e) {}
     } else {
